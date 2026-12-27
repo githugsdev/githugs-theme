@@ -25,12 +25,12 @@
     "neon": "#d4ff00",
     "lime": "#d4ff00",
     "purple": "#cf9fff",
-    "pink": "#ff6be8",
+    "pink": "#f291c9",
     "red": "#ff6178",
     "orange": "#ff9e4f",
     "yellow": "#ffdf7e",
     "mint": "#5fe0b0",
-    "aqua": "#2fc9d6",
+    "aqua": "#4fd6de",
     "blue": "#6fb1ff"
   },
   "soft": {
@@ -44,7 +44,7 @@
     "neon": "#cde46f",
     "lime": "#cde46f",
     "purple": "#c8abe8",
-    "pink": "#e893d3",
+    "pink": "#dfa3c6",
     "red": "#ee8f8f",
     "orange": "#e5a87c",
     "yellow": "#e0cd98",

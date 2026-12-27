@@ -55,12 +55,12 @@ Dark is the main one. Soft is the same colors turned down for long days, so far 
 | Neon | `neon` | `#d4ff00` | `#cde46f` | `#d4ff00` | The main color. Buttons and highlights |
 | Lime | `lime` | `#d4ff00` | `#cde46f` | `#4a6300` | Declarations. Neon you can read on a light page |
 | Orchid | `purple` | `#cf9fff` | `#c8abe8` | `#6b2fc4` | Links, focus, and control flow |
-| Bubblegum | `pink` | `#ff6be8` | `#e893d3` | `#a3189b` | Types |
+| Bubblegum | `pink` | `#f291c9` | `#dfa3c6` | `#a3189b` | Types |
 | Taillight | `red` | `#ff6178` | `#ee8f8f` | `#b81f2b` | Errors |
 | Ember | `orange` | `#ff9e4f` | `#e5a87c` | `#9a4300` | Warnings, numbers, and constants |
 | Porch Light | `yellow` | `#ffdf7e` | `#e0cd98` | `#7a5c00` | Parameters and attributes |
 | Mint | `mint` | `#5fe0b0` | `#8fcfb2` | `#0b6b52` | Strings and success |
-| Lagoon | `aqua` | `#2fc9d6` | `#78c0c9` | `#00687d` | Properties and keys |
+| Lagoon | `aqua` | `#4fd6de` | `#78c0c9` | `#00687d` | Properties and keys |
 | Skyline | `blue` | `#6fb1ff` | `#8fb8e8` | `#1259b8` | Functions and info |
 
 The same colors are in [palette.json](palette.json).
