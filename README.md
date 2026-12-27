@@ -78,4 +78,6 @@ If you like it you can [support this project](https://ko-fi.com/githugs).
 
 ## License
 
-[MIT](LICENSE). The icon is [Phosphor](https://phosphoricons.com) (MIT).
+[MIT](LICENSE). Use it, change it, and share it.
+
+The heart icon is from [Phosphor](https://phosphoricons.com). It has its own MIT license and a copy sits next to the icon in each folder. The Jellyfin theme loads Atkinson Hyperlegible Next and Bricolage Grotesque from Bunny Fonts. Both are free under the SIL Open Font License.
