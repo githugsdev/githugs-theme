@@ -54,7 +54,7 @@ Dark is the main one. Soft is the same colors turned down for long days, so far 
 | Comment | `#8b8494` | `#8d859b` | `#7b6a92` | Comments |
 | Neon | `#d4ff00` | `#cde46f` | `#d4ff00` | The main color. Buttons and highlights |
 | Lime | `#d4ff00` | `#cde46f` | `#4a6300` | Declarations. Neon you can read on a light page |
-| Purple | `#9585ff` | `#aba0ee` | `#5a3fd6` | Links, focus, and control flow |
+| Purple | `#b79cff` | `#b8a5ec` | `#6b2fc4` | Links, focus, and control flow |
 | Pink | `#f7a1f5` | `#e2afe0` | `#a3189b` | Types |
 | Red | `#ff6178` | `#ee8f8f` | `#b81f2b` | Errors |
 | Orange | `#ff9e4f` | `#e5a87c` | `#9a4300` | Warnings, numbers, and constants |
