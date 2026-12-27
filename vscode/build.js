@@ -2,7 +2,7 @@
   GITHUGS FOR VS CODE
   made by githugs
 
-  makes the two theme files from palette.json. run it with node build.js
+  makes the three theme files from palette.json. run it with node build.js
 
   CODE COLORS
   SMARTER CODE COLORS
@@ -24,37 +24,37 @@ const code = (c) => [
   ["Plain text and variables", c.text, "", ["source", "text", "variable", "variable.other", "support.variable"]],
   ["Punctuation", c.dim, "", ["punctuation", "meta.brace", "meta.delimiter", "keyword.operator.type.annotation", "keyword.operator.optional"]],
 
-  ["Declarations", c.pink, "", ["storage", "storage.type", "storage.modifier", "keyword.other.fn", "keyword.other.var", "keyword.declaration", "keyword.function", "keyword.type", "keyword.var", "keyword.const", "storage.type.function.arrow"]],
-  ["Control flow and imports", c.purple, "italic", ["keyword", "keyword.control", "keyword.control.import", "keyword.control.export", "keyword.control.from", "keyword.other.use", "keyword.package", "keyword.import", "keyword.operator.new", "keyword.operator.expression", "keyword.operator.logical.python", "keyword.operator.word"]],
-  ["Operators", c.red, "", ["keyword.operator", "keyword.operator.assignment", "keyword.operator.arithmetic", "keyword.operator.comparison", "keyword.operator.logical", "keyword.operator.spread", "keyword.operator.rest", "punctuation.separator.key-value.mapping.php"]],
+  ["Declarations", c.lime, "", ["storage", "storage.type", "storage.modifier", "keyword.other.fn", "keyword.other.var", "keyword.declaration", "keyword.function", "keyword.type", "keyword.var", "keyword.const", "storage.type.function.arrow"]],
+  ["Control flow and imports", c.purple, "", ["keyword", "keyword.control", "keyword.control.import", "keyword.control.export", "keyword.control.from", "keyword.other.use", "keyword.package", "keyword.import", "keyword.operator.new", "keyword.operator.expression", "keyword.operator.logical.python", "keyword.operator.word"]],
+  ["Operators", c.dim, "", ["keyword.operator", "keyword.operator.assignment", "keyword.operator.arithmetic", "keyword.operator.comparison", "keyword.operator.logical", "keyword.operator.spread", "keyword.operator.rest", "punctuation.separator.key-value.mapping.php"]],
 
-  ["Functions", c.lime, "", ["entity.name.function", "support.function", "meta.function-call.generic", "variable.function", "entity.name.command", "support.function.builtin"]],
-  ["Classes and types", c.blue, "", ["entity.name.type", "entity.name.class", "entity.name.namespace", "entity.name.scope-resolution", "entity.other.inherited-class", "support.class", "support.type", "support.type.primitive", "storage.type.java", "storage.type.cs", "storage.type.primitive", "storage.type.built-in", "keyword.type.go", "storage.type.numeric.go", "storage.type.string.go", "storage.type.boolean.go"]],
-  ["Parameters", c.yellow, "italic", ["variable.parameter", "meta.parameter variable", "entity.name.variable.parameter", "variable.parameter.function.language.python"]],
+  ["Functions", c.blue, "", ["entity.name.function", "support.function", "meta.function-call.generic", "variable.function", "entity.name.command", "support.function.builtin"]],
+  ["Classes and types", c.pink, "", ["entity.name.type", "entity.name.class", "entity.name.namespace", "entity.name.scope-resolution", "entity.other.inherited-class", "support.class", "support.type", "support.type.primitive", "storage.type.java", "storage.type.cs", "storage.type.primitive", "storage.type.built-in", "keyword.type.go", "storage.type.numeric.go", "storage.type.string.go", "storage.type.boolean.go"]],
+  ["Parameters", c.yellow, "", ["variable.parameter", "meta.parameter variable", "entity.name.variable.parameter", "variable.parameter.function.language.python"]],
   ["Properties and keys", c.aqua, "", ["variable.other.property", "variable.other.object.property", "variable.other.member", "support.variable.property", "meta.object-literal.key", "entity.name.tag.yaml", "support.type.property-name", "support.type.property-name.json", "support.type.property-name.toml", "variable.object.property", "entity.name.variable.property"]],
 
   ["Strings", c.mint, "", ["string", "string.quoted", "string.template", "punctuation.definition.string", "string.unquoted"]],
   ["Numbers and constants", c.orange, "", ["constant", "constant.numeric", "constant.language", "constant.other", "variable.other.constant.property", "variable.other.enummember", "support.constant", "keyword.other.unit"]],
-  ["This and self", c.orange, "italic", ["variable.language", "variable.parameter.function.language.special.self", "keyword.other.this"]],
+  ["This and self", c.orange, "", ["variable.language", "variable.parameter.function.language.special.self", "keyword.other.this"]],
   ["Escapes", c.orange, "bold", ["constant.character.escape", "constant.other.placeholder"]],
   ["Regex", c.yellow, "", ["string.regexp", "string.regexp punctuation.definition.string", "string.regexp keyword.other"]],
-  ["Holes in strings", c.red, "", ["punctuation.definition.template-expression", "punctuation.section.embedded", "punctuation.definition.interpolation", "constant.character.format.placeholder"]],
+  ["Holes in strings", c.purple, "", ["punctuation.definition.template-expression", "punctuation.section.embedded", "punctuation.definition.interpolation", "constant.character.format.placeholder"]],
   ["Code inside strings", c.text, "", ["meta.template.expression", "meta.interpolation", "string.template meta.embedded"]],
   ["Decorators", c.purple, "", ["meta.decorator", "meta.decorator variable", "entity.name.function.decorator", "punctuation.decorator", "punctuation.definition.decorator", "storage.type.annotation", "meta.attribute.rust"]],
 
-  ["HTML tags", c.pink, "", ["entity.name.tag", "meta.tag.sgml", "entity.name.tag.doctype"]],
-  ["Components", c.blue, "", ["support.class.component", "entity.name.tag support.class.component"]],
-  ["HTML attributes", c.yellow, "italic", ["entity.other.attribute-name"]],
+  ["HTML tags", c.lime, "", ["entity.name.tag", "meta.tag.sgml", "entity.name.tag.doctype"]],
+  ["Components", c.pink, "", ["support.class.component", "entity.name.tag support.class.component"]],
+  ["HTML attributes", c.yellow, "", ["entity.other.attribute-name"]],
   ["HTML entities", c.orange, "", ["constant.character.entity"]],
 
-  ["CSS classes", c.lime, "", ["entity.other.attribute-name.class.css", "entity.other.attribute-name.class", "entity.other.attribute-name.parent-selector"]],
+  ["CSS classes", c.blue, "", ["entity.other.attribute-name.class.css", "entity.other.attribute-name.class", "entity.other.attribute-name.parent-selector"]],
   ["CSS ids", c.orange, "", ["entity.other.attribute-name.id"]],
-  ["CSS pseudo classes", c.purple, "italic", ["entity.other.attribute-name.pseudo-class", "entity.other.attribute-name.pseudo-element"]],
+  ["CSS pseudo classes", c.purple, "", ["entity.other.attribute-name.pseudo-class", "entity.other.attribute-name.pseudo-element"]],
   ["CSS properties", c.aqua, "", ["support.type.property-name.css", "support.type.vendored.property-name"]],
   ["CSS variables", c.yellow, "", ["variable.css", "variable.scss", "variable.argument.css", "support.type.custom-property.css"]],
   ["CSS values", c.mint, "", ["support.constant.property-value", "support.constant.font-name", "meta.property-value.css"]],
-  ["CSS units", c.red, "", ["keyword.other.unit.css", "keyword.other.unit"]],
-  ["CSS at rules", c.pink, "", ["keyword.control.at-rule", "punctuation.definition.keyword"]],
+  ["CSS units", c.orange, "", ["keyword.other.unit.css", "keyword.other.unit"]],
+  ["CSS at rules", c.purple, "", ["keyword.control.at-rule", "punctuation.definition.keyword"]],
 
   ["Markdown headings", c.lime, "bold", ["markup.heading", "entity.name.section", "punctuation.definition.heading"]],
   ["Markdown bold", c.pink, "bold", ["markup.bold"]],
@@ -64,7 +64,7 @@ const code = (c) => [
   ["Markdown link words", c.purple, "", ["string.other.link.title", "string.other.link.description", "meta.link.inline"]],
   ["Markdown code", c.mint, "", ["markup.inline.raw", "markup.fenced_code.block", "markup.raw"]],
   ["Markdown quotes", c.comment, "italic", ["markup.quote"]],
-  ["Markdown lists", c.red, "", ["punctuation.definition.list.begin", "markup.list punctuation.definition.list"]],
+  ["Markdown lists", c.purple, "", ["punctuation.definition.list.begin", "markup.list punctuation.definition.list"]],
 
   ["Added", c.mint, "", ["markup.inserted", "punctuation.definition.inserted"]],
   ["Removed", c.red, "", ["markup.deleted", "punctuation.definition.deleted"]],
@@ -79,28 +79,28 @@ const code = (c) => [
 
 // some languages tell vs code exactly what a word is. same colors as above
 const smart = (c) => ({
-  class: c.blue,
-  interface: { foreground: c.blue, italic: true },
-  struct: c.blue,
-  enum: c.blue,
-  type: c.blue,
-  typeParameter: { foreground: c.blue, italic: true },
-  namespace: c.blue,
-  function: c.lime,
-  method: c.lime,
-  macro: c.lime,
+  class: c.pink,
+  interface: { foreground: c.pink, italic: true },
+  struct: c.pink,
+  enum: c.pink,
+  type: c.pink,
+  typeParameter: { foreground: c.pink, italic: true },
+  namespace: c.pink,
+  function: c.blue,
+  method: c.blue,
+  macro: c.blue,
   decorator: c.purple,
-  parameter: { foreground: c.yellow, italic: true },
+  parameter: c.yellow,
   property: c.aqua,
   enumMember: c.orange,
   variable: c.text,
-  "variable.defaultLibrary": c.blue,
+  "variable.defaultLibrary": c.pink,
   "variable.constant": c.orange,
-  selfKeyword: { foreground: c.orange, italic: true },
+  selfKeyword: c.orange,
   string: c.mint,
   number: c.orange,
   regexp: c.yellow,
-  operator: c.red,
+  operator: c.dim,
   comment: { foreground: c.comment, italic: true },
   "*.deprecated": { strikethrough: true },
 });
@@ -140,7 +140,7 @@ const editor = (c, dark) => {
     // buttons and boxes
     "button.background": c.neon,
     "button.foreground": dark ? c.background : c.text,
-    "button.hoverBackground": dark ? "#e2ff57" : "#c3eb00",
+    "button.hoverBackground": see(c.neon, 0.85),
     "button.secondaryBackground": c.raised,
     "button.secondaryForeground": c.text,
     "button.secondaryHoverBackground": see(c.line, 0.4),
@@ -441,12 +441,12 @@ const editor = (c, dark) => {
     "terminal.ansiCyan": c.aqua,
     "terminal.ansiWhite": dark ? c.text : c.dim,
     "terminal.ansiBrightBlack": c.comment,
-    "terminal.ansiBrightRed": dark ? "#ffa1a9" : c.red,
+    "terminal.ansiBrightRed": c.red,
     "terminal.ansiBrightGreen": c.lime,
     "terminal.ansiBrightYellow": c.orange,
     "terminal.ansiBrightBlue": c.purple,
-    "terminal.ansiBrightMagenta": dark ? "#ffb3da" : c.pink,
-    "terminal.ansiBrightCyan": dark ? "#8aeaf0" : c.aqua,
+    "terminal.ansiBrightMagenta": c.pink,
+    "terminal.ansiBrightCyan": c.aqua,
     "terminal.ansiBrightWhite": dark ? "#ffffff" : c.text,
     "terminalCommandDecoration.defaultBackground": c.line,
     "terminalCommandDecoration.successBackground": c.mint,
@@ -498,7 +498,7 @@ const editor = (c, dark) => {
 
     // icons in the outline and suggestions match the code
     ...Object.fromEntries(Object.entries({
-      array: c.orange, boolean: c.orange, class: c.blue, constant: c.orange, constructor: c.lime, enumerator: c.blue, enumeratorMember: c.orange, event: c.pink, field: c.aqua, function: c.lime, interface: c.blue, key: c.aqua, keyword: c.pink, method: c.lime, module: c.blue, namespace: c.blue, null: c.orange, number: c.orange, object: c.blue, operator: c.red, property: c.aqua, string: c.mint, struct: c.blue, typeParameter: c.blue, variable: c.text,
+      array: c.orange, boolean: c.orange, class: c.pink, constant: c.orange, constructor: c.blue, enumerator: c.pink, enumeratorMember: c.orange, event: c.purple, field: c.aqua, function: c.blue, interface: c.pink, key: c.aqua, keyword: c.lime, method: c.blue, module: c.pink, namespace: c.pink, null: c.orange, number: c.orange, object: c.pink, operator: c.dim, property: c.aqua, string: c.mint, struct: c.pink, typeParameter: c.pink, variable: c.text,
     }).map(([kind, color]) => [`symbolIcon.${kind}Foreground`, color])),
   };
 };
@@ -506,16 +506,19 @@ const editor = (c, dark) => {
 
 /* ==================== BUILD ==================== */
 
-for (const type of ["dark", "light"]) {
-  const colors = palette[type];
+const VERSIONS = { dark: "GitHugs Dark", soft: "GitHugs Soft", light: "GitHugs Light" };
+
+for (const [version, name] of Object.entries(VERSIONS)) {
+  const colors = palette[version];
+  const type = version === "light" ? "light" : "dark";
   const theme = {
     $schema: "vscode://schemas/color-theme",
-    name: `GitHugs ${type === "dark" ? "Dark" : "Light"}`,
+    name,
     type,
     semanticHighlighting: true,
     semanticTokenColors: smart(colors),
     colors: editor(colors, type === "dark"),
     tokenColors: code(colors).map(([name, foreground, fontStyle, scope]) => ({ name, scope, settings: { foreground, fontStyle } })),
   };
-  fs.writeFileSync(path.join(__dirname, `themes/githugs-${type}.json`), `${JSON.stringify(theme, null, 2)}\n`);
+  fs.writeFileSync(path.join(__dirname, `themes/githugs-${version}.json`), `${JSON.stringify(theme, null, 2)}\n`);
 }

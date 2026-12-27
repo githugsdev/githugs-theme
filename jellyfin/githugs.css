@@ -27,7 +27,7 @@ html:root {
   --text: #ededed;
   --dim: #a8a8a8;
   --neon: #d4ff00;
-  --purple: #b79cff;
+  --purple: #9585ff;
   --soft: 0.75rem;
 
   /* newer versions of Jellyfin read these */
@@ -39,7 +39,7 @@ html:root {
   --jf-palette-primary-dark: #b8de00;
   --jf-palette-primary-contrastText: var(--background);
   --jf-palette-secondary-main: var(--purple);
-  --jf-palette-secondary-mainChannel: 183 156 255;
+  --jf-palette-secondary-mainChannel: 149 133 255;
   --jf-palette-secondary-contrastText: var(--background);
   --jf-palette-text-primary: var(--text);
   --jf-palette-text-secondary: var(--dim);

@@ -1,20 +1,24 @@
 # GitHugs for VS Code
 
-Near black with neon and purple. The light one is soft pink with purple. Every part of your code gets its own color.
+Near black with neon and purple. Every part of your code gets its own color.
+
+- **GitHugs Dark:** bright on near black
+- **GitHugs Soft:** the same colors turned down
+- **GitHugs Light:** purple and pink on a soft white
 
 | Color | What it's for |
 | --- | --- |
-| Pink | Declarations like `const`, `class`, and `async` |
+| Neon | Declarations like `const`, `class`, and `async`. HTML tags too |
 | Purple | Control flow and imports like `if`, `return`, and `from` |
-| Lime | Functions |
-| Blue | Classes and types |
+| Blue | Functions and CSS classes |
+| Pink | Classes and types |
 | Yellow | Parameters and HTML attributes |
 | Aqua | Properties and keys |
 | Mint | Strings |
 | Orange | Numbers, true and false, and `this` |
-| Red | Operators and mistakes |
-| Gray | Punctuation |
-| Gray purple | Comments |
+| Gray | Symbols and punctuation |
+| Gray italic | Comments |
+| Red | Mistakes |
 
 Brackets that match get the same color too. The terminal, Git, and debugging colors are all in here.
 
@@ -26,7 +30,7 @@ Download the repo and run this inside the `vscode` folder:
 npx @vscode/vsce package --out githugs-theme.vsix && code --install-extension githugs-theme.vsix
 ```
 
-Then press Cmd+K Cmd+T (Ctrl+K Ctrl+T on Windows and Linux) and pick **GitHugs Dark** or **GitHugs Light**.
+Then press Cmd+K Cmd+T (Ctrl+K Ctrl+T on Windows and Linux) and pick **GitHugs Dark**, **GitHugs Soft**, or **GitHugs Light**.
 
 ## Change a color
 
