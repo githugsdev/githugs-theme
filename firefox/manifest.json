@@ -1,0 +1,111 @@
+{
+  "manifest_version": 2,
+  "name": "GitHugs",
+  "version": "1.0.0",
+  "description": "Near black and neon in dark mode. Soft pink and purple in light mode.",
+  "icons": {
+    "128": "icon-128.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "githugs-theme@githugs.online",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "theme": {
+    "colors": {
+      "frame": "#f1e4f4",
+      "frame_inactive": "#f1e4f4",
+      "tab_background_text": "#655879",
+      "tab_selected": "#ffffff",
+      "tab_text": "#6b2fc4",
+      "tab_line": "#6b2fc4",
+      "tab_loading": "#6b2fc4",
+      "tab_background_separator": "#8b7a9e",
+      "toolbar": "#ffffff",
+      "toolbar_text": "#2b2240",
+      "toolbar_top_separator": "#f1e4f4",
+      "toolbar_bottom_separator": "#f1e4f4",
+      "toolbar_vertical_separator": "#8b7a9e",
+      "icons": "#2b2240",
+      "icons_attention": "#6b2fc4",
+      "button_background_hover": "#f1e4f4",
+      "button_background_active": "#8b7a9e",
+      "toolbar_field": "#fff8fc",
+      "toolbar_field_text": "#2b2240",
+      "toolbar_field_border": "#8b7a9e",
+      "toolbar_field_focus": "#fff8fc",
+      "toolbar_field_text_focus": "#2b2240",
+      "toolbar_field_border_focus": "#6b2fc4",
+      "toolbar_field_highlight": "#6b2fc4",
+      "toolbar_field_highlight_text": "#ffffff",
+      "popup": "#ffffff",
+      "popup_text": "#2b2240",
+      "popup_border": "#8b7a9e",
+      "popup_highlight": "#f1e4f4",
+      "popup_highlight_text": "#2b2240",
+      "sidebar": "#fff8fc",
+      "sidebar_text": "#2b2240",
+      "sidebar_border": "#f1e4f4",
+      "sidebar_highlight": "#6b2fc4",
+      "sidebar_highlight_text": "#ffffff",
+      "ntp_background": "#fff8fc",
+      "ntp_card_background": "#ffffff",
+      "ntp_text": "#2b2240"
+    },
+    "properties": {
+      "color_scheme": "light",
+      "content_color_scheme": "auto"
+    }
+  },
+  "dark_theme": {
+    "colors": {
+      "frame": "#0a0a0a",
+      "frame_inactive": "#0a0a0a",
+      "tab_background_text": "#a8a8a8",
+      "tab_selected": "#1c1922",
+      "tab_text": "#d4ff00",
+      "tab_line": "#d4ff00",
+      "tab_loading": "#d4ff00",
+      "tab_background_separator": "#6f667f",
+      "toolbar": "#1c1922",
+      "toolbar_text": "#ededed",
+      "toolbar_top_separator": "#0a0a0a",
+      "toolbar_bottom_separator": "#2b2634",
+      "toolbar_vertical_separator": "#6f667f",
+      "icons": "#ededed",
+      "icons_attention": "#d4ff00",
+      "button_background_hover": "#2b2634",
+      "button_background_active": "#6f667f",
+      "toolbar_field": "#0a0a0a",
+      "toolbar_field_text": "#ededed",
+      "toolbar_field_border": "#6f667f",
+      "toolbar_field_focus": "#0a0a0a",
+      "toolbar_field_text_focus": "#ededed",
+      "toolbar_field_border_focus": "#b79cff",
+      "toolbar_field_highlight": "#b79cff",
+      "toolbar_field_highlight_text": "#0a0a0a",
+      "popup": "#1c1922",
+      "popup_text": "#ededed",
+      "popup_border": "#6f667f",
+      "popup_highlight": "#2b2634",
+      "popup_highlight_text": "#ededed",
+      "sidebar": "#0a0a0a",
+      "sidebar_text": "#ededed",
+      "sidebar_border": "#2b2634",
+      "sidebar_highlight": "#b79cff",
+      "sidebar_highlight_text": "#0a0a0a",
+      "ntp_background": "#0a0a0a",
+      "ntp_card_background": "#1c1922",
+      "ntp_text": "#ededed"
+    },
+    "properties": {
+      "color_scheme": "dark",
+      "content_color_scheme": "auto"
+    }
+  }
+}

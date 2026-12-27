@@ -1,0 +1,41 @@
+{
+  "name": "GitHugs",
+  "dark": {
+    "background": "#0a0a0a",
+    "surface": "#1c1922",
+    "raised": "#2b2634",
+    "line": "#6f667f",
+    "text": "#ededed",
+    "dim": "#a8a8a8",
+    "comment": "#9087a3",
+    "neon": "#d4ff00",
+    "lime": "#d4ff00",
+    "purple": "#b79cff",
+    "pink": "#ff8ac6",
+    "red": "#ff7a85",
+    "orange": "#ffb066",
+    "yellow": "#ffe99a",
+    "mint": "#6ff0c0",
+    "aqua": "#3fd6e0",
+    "blue": "#7cc7ff"
+  },
+  "light": {
+    "background": "#fff8fc",
+    "surface": "#ffffff",
+    "raised": "#f1e4f4",
+    "line": "#8b7a9e",
+    "text": "#2b2240",
+    "dim": "#655879",
+    "comment": "#7b6a92",
+    "neon": "#d4ff00",
+    "lime": "#4a6300",
+    "purple": "#6b2fc4",
+    "pink": "#b0186f",
+    "red": "#b3203a",
+    "orange": "#964500",
+    "yellow": "#7a5c00",
+    "mint": "#0b6b52",
+    "aqua": "#00687d",
+    "blue": "#1262a8"
+  }
+}

@@ -1,0 +1,117 @@
+/*
+  GITHUGS FOR JELLYFIN
+  made by githugs
+
+  goes on top of the Dark theme
+
+  COLORS
+  FONTS
+  PAGE
+  BUTTONS
+  MENUS AND TABS
+  POSTERS
+  FORMS
+  PLAYER
+*/
+
+@import url("https://fonts.bunny.net/css?family=atkinson-hyperlegible-next:400,600|bricolage-grotesque:700");
+
+
+/* ==================== COLORS ==================== */
+
+html:root {
+  --background: #0a0a0a;
+  --surface: #1c1922;
+  --raised: #2b2634;
+  --line: #6f667f;
+  --text: #ededed;
+  --dim: #a8a8a8;
+  --neon: #d4ff00;
+  --purple: #b79cff;
+  --soft: 0.75rem;
+
+  /* newer versions of Jellyfin read these */
+  --jf-palette-background-default: var(--background);
+  --jf-palette-background-paper: var(--surface);
+  --jf-palette-primary-main: var(--neon);
+  --jf-palette-primary-mainChannel: 212 255 0;
+  --jf-palette-primary-light: #e2ff57;
+  --jf-palette-primary-dark: #b8de00;
+  --jf-palette-primary-contrastText: var(--background);
+  --jf-palette-secondary-main: var(--purple);
+  --jf-palette-secondary-mainChannel: 183 156 255;
+  --jf-palette-secondary-contrastText: var(--background);
+  --jf-palette-text-primary: var(--text);
+  --jf-palette-text-secondary: var(--dim);
+  --jf-palette-AppBar-defaultBg: var(--background);
+  --jf-palette-Button-inheritContainedBg: var(--surface);
+  --jf-palette-Button-inheritContainedHoverBg: var(--raised);
+  --jf-palette-FilledInput-bg: var(--surface);
+  --jf-palette-SnackbarContent-bg: var(--surface);
+  --jf-palette-SnackbarContent-color: var(--text);
+  --jf-card-borderRadius: var(--soft);
+}
+
+
+/* ==================== FONTS ==================== */
+
+html, body, button, input, select, textarea { font-family: "Atkinson Hyperlegible Next", "Noto Sans", sans-serif; }
+h1, h2, h3, .sectionTitle, .pageTitle { font-family: "Bricolage Grotesque", "Noto Sans", sans-serif; font-weight: 700; letter-spacing: -0.02em; }
+
+
+/* ==================== PAGE ==================== */
+
+html, .backgroundContainer, .dialog, .mainDrawer, .drawer-open, .nowPlayingPlaylist, .nowPlayingContextMenu, .skinHeader-withBackground { background-color: var(--background); }
+html, .skinHeader { color: var(--text); }
+.backgroundContainer.withBackdrop { background-color: rgb(10 10 10 / 0.86); }
+.detailRibbon { background: rgb(28 25 34 / 0.85); }
+.appfooter, .toast, .paperList, .visualCardBox, .collapseContent, .formDialogHeader:not(.formDialogHeader-clear), .formDialogFooter:not(.formDialogFooter-clear) { background-color: var(--surface); color: var(--text); }
+.dialog:not(.dialog-fullscreen), .paperList, .toast { border-radius: var(--soft); }
+.cardText-secondary, .secondaryText, .fieldDescription, .listItem .secondary, .nowPlayingBarSecondaryText { color: var(--dim); }
+
+
+/* ==================== BUTTONS ==================== */
+
+.raised, .fab { background: var(--surface); color: var(--text); }
+.raised, .emby-input, .emby-textarea, .emby-select-withcolor { border-radius: var(--soft); }
+.raised:hover { background: var(--raised); }
+.button-submit, .button-submit:hover { background: var(--neon); color: var(--background); }
+.raised:focus, .button-submit:focus { background: var(--purple); color: var(--background); }
+.button-link, .button-flat:hover, .buttonActive { color: var(--purple) !important; }
+.paper-icon-button-light:hover:not(:disabled) { background-color: rgb(212 255 0 / 0.15); color: var(--neon); }
+
+
+/* ==================== MENUS AND TABS ==================== */
+
+.navMenuOption { border-radius: var(--soft); }
+.navMenuOption-selected { background: var(--neon) !important; color: var(--background) !important; }
+.emby-tab-button { color: var(--dim); }
+.emby-tab-button:hover { color: var(--purple); }
+.emby-tab-button-active { color: var(--neon); }
+
+
+/* ==================== POSTERS ==================== */
+
+.cardScalable, .cardContent, .cardImageContainer, .cardOverlayContainer, .cardPadder, .blurhash-canvas, .itemDetailImage { border-radius: var(--soft); }
+.card:focus .cardScalable, .card:focus .cardBox.visualCardBox { border-color: var(--purple) !important; }
+.innerCardFooter { border-radius: 0 0 var(--soft) var(--soft); }
+.countIndicator, .playedIndicator, .mediaSourceIndicator, .fullSyncIndicator { background: var(--neon); color: var(--background); }
+.itemProgressBarForeground { background-color: var(--neon); }
+
+
+/* ==================== FORMS ==================== */
+
+.emby-input, .emby-textarea, .emby-select-withcolor { border: 1.5px solid var(--line); background: var(--surface); color: var(--text); }
+.emby-input:focus, .emby-textarea:focus, .emby-select-withcolor:focus { border-color: var(--purple) !important; }
+.inputLabelFocused, .selectLabelFocused, .textareaLabelFocused { color: var(--purple); }
+.emby-checkbox:checked + span + .checkboxOutline { border-color: var(--neon); background-color: var(--neon); }
+.emby-checkbox:checked + span + .checkboxOutline .checkboxIcon { color: var(--background); }
+
+
+/* ==================== PLAYER ==================== */
+
+.mdl-slider::-webkit-slider-thumb { background: var(--neon); }
+.mdl-slider::-moz-range-thumb { background: var(--neon); }
+.mdl-slider-background-lower { background-color: var(--neon); }
+.progressring-spiner, .mdl-spinner__layer { border-color: var(--neon) !important; }
+.upNextDialog-countdownText { color: var(--neon); }

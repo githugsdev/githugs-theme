@@ -1,0 +1,21 @@
+{
+  "name": "githugs-theme",
+  "displayName": "GitHugs Theme",
+  "description": "Near black with neon and purple. The light one is soft pink with purple. Every part of your code gets its own color.",
+  "version": "1.0.0",
+  "publisher": "githugs",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": { "color": "#0a0a0a", "theme": "dark" },
+  "repository": { "type": "git", "url": "https://github.com/kirenia/githugs-theme.git", "directory": "vscode" },
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Themes"],
+  "keywords": ["theme", "dark theme", "light theme", "neon", "githugs"],
+  "scripts": { "build": "node build.js" },
+  "contributes": {
+    "themes": [
+      { "id": "githugs-dark", "label": "GitHugs Dark", "uiTheme": "vs-dark", "path": "./themes/githugs-dark.json" },
+      { "id": "githugs-light", "label": "GitHugs Light", "uiTheme": "vs", "path": "./themes/githugs-light.json" }
+    ]
+  }
+}

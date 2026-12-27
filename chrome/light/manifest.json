@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "GitHugs Light",
+  "version": "1.0.0",
+  "description": "Soft pink and white with purple.",
+  "icons": {
+    "128": "icon-128.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [241, 228, 244],
+      "toolbar": [255, 255, 255],
+      "background_tab": [241, 228, 244],
+      "tab_text": [107, 47, 196],
+      "tab_background_text": [101, 88, 121],
+      "toolbar_text": [43, 34, 64],
+      "toolbar_button_icon": [43, 34, 64],
+      "bookmark_text": [43, 34, 64],
+      "omnibox_background": [255, 248, 252],
+      "omnibox_text": [43, 34, 64],
+      "button_background": [255, 255, 255],
+      "ntp_background": [255, 248, 252],
+      "ntp_text": [43, 34, 64],
+      "ntp_link": [107, 47, 196],
+      "ntp_header": [107, 47, 196],
+      "frame_inactive": [241, 228, 244],
+      "background_tab_inactive": [241, 228, 244],
+      "tab_background_text_inactive": [101, 88, 121],
+      "frame_incognito": [43, 34, 64],
+      "frame_incognito_inactive": [43, 34, 64],
+      "background_tab_incognito": [43, 34, 64],
+      "background_tab_incognito_inactive": [43, 34, 64],
+      "tab_background_text_incognito": [237, 237, 237],
+      "tab_background_text_incognito_inactive": [237, 237, 237]
+    },
+    "properties": {
+      "ntp_logo_alternate": 1
+    }
+  }
+}
