@@ -32,6 +32,10 @@ npx @vscode/vsce package --out githugs-theme.vsix && code --install-extension gi
 
 Then press Cmd+K Cmd+T (Ctrl+K Ctrl+T on Windows and Linux) and pick **GitHugs Dark**, **GitHugs Soft**, or **GitHugs Light**.
 
+## Update it
+
+Download the repo again and run the same command with `--force` on the end. Then press Cmd+Shift+P (Ctrl+Shift+P on Windows and Linux) and run **Developer: Reload Window**.
+
 ## Change a color
 
 The colors come from `palette.json` in the main folder. `build.js` decides what gets which one. Run `node build.js` after you change either.

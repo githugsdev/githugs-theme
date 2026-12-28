@@ -48,7 +48,7 @@ function row(key) {
   item.querySelector(".dot").setAttribute("fill", hex);
   item.querySelector("b").textContent = name;
   item.querySelector("small").textContent = [common, hex].filter(Boolean).join(" · ");
-  item.querySelector("button").setAttribute("aria-label", `Copy ${name}, ${common}, ${hex}`);
+  item.querySelector("button").setAttribute("aria-label", `Copy ${[name, common, hex].filter(Boolean).join(", ")}`);
   item.querySelector("button").addEventListener("click", ({ currentTarget }) => copy(currentTarget, name, hex));
   return item;
 }

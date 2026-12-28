@@ -7,7 +7,7 @@
 
 const ENOUGH = 10;
 
-fetch("https://api.github.com/repos/kirenia/githugs-theme")
+fetch("https://api.github.com/repos/githugsdev/githugs-theme")
   .then((answer) => answer.json())
   .then(({ stargazers_count: count }) => {
     if (!(count >= ENOUGH)) return;

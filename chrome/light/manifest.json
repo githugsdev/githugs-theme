@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "GitHugs Light",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Soft pink and white with purple.",
   "icons": {
     "128": "icon-128.png"
