@@ -20,6 +20,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 256 256%22%3E%3Crect width=%22256%22 height=%22256%22 rx=%2256%22 fill=%22%230a0a0a%22/%3E%3Ccircle cx=%2296%22 cy=%22128%22 r=%2248%22 fill=%22%23d8f54b%22/%3E%3Ccircle cx=%22168%22 cy=%22128%22 r=%2240%22 fill=%22%23cd9afc%22/%3E%3C/svg%3E">
 
   <!-- MY FILES -->
+  <link rel="preload" href="/theme/fonts/bricolage-grotesque-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/theme/style.css">
   <script src="/theme/js/version.js"></script>
   <script src="/theme/js/gsap/gsap.min.js" defer></script>
@@ -107,11 +108,34 @@
     <!-- COLORS. js/colors.js fills this in from palette.json -->
     <section aria-labelledby="colors-title">
       <h2 id="colors-title">the colors</h2>
-      <p>Tap one to copy it.</p>
+      <p id="tap">Tap one to copy it.</p>
       <label class="hide" for="find">Find a color</label>
       <input type="search" id="find" placeholder="Try purple" autocomplete="off" autocapitalize="off">
       <ul id="colors" role="list"></ul>
       <p id="note" role="status"></p>
+
+      <!-- The dark ones for anyone without JavaScript. Change these if palette.json changes -->
+      <noscript>
+        <ul class="colors" role="list">
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#d8f54b" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Neon</b><small>neon green · #d8f54b</small></span></li>
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#cd9afc" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Orchid</b><small>purple · #cd9afc</small></span></li>
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#f988cd" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Bubblegum</b><small>pink · #f988cd</small></span></li>
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#ff6178" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Taillight</b><small>red · #ff6178</small></span></li>
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#ff9e4f" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Ember</b><small>orange · #ff9e4f</small></span></li>
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#ffdf7e" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Porch Light</b><small>yellow · #ffdf7e</small></span></li>
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#5fe0b0" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Mint</b><small>mint green · #5fe0b0</small></span></li>
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#8af3f2" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Lagoon</b><small>cyan · #8af3f2</small></span></li>
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#6fb1ff" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Skyline</b><small>blue · #6fb1ff</small></span></li>
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#ededed" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Moonlight</b><small>off white · #ededed</small></span></li>
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#a8a8a8" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Dim</b><small>#a8a8a8</small></span></li>
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#8b8494" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Static</b><small>gray · #8b8494</small></span></li>
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#0a0a0a" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Blackout</b><small>black · #0a0a0a</small></span></li>
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#1c1922" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Surface</b><small>#1c1922</small></span></li>
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#2b2634" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Raised</b><small>#2b2634</small></span></li>
+          <li><svg class="dot" viewBox="0 0 40 40" fill="#6f667f" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="12"/></svg><span><b>Line</b><small>#6f667f</small></span></li>
+        </ul>
+      </noscript>
+
       <p>They're all in <a href="/theme/palette.json">one file</a> too.</p>
     </section>
 

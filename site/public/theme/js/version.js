@@ -32,6 +32,9 @@ function wear(name) {
 
 root.dataset.version = version();
 
+// Hides the big stuff until the GSAP is ready so you don't see it twice
+if (matchMedia("(prefers-reduced-motion: no-preference)").matches) root.classList.add("waiting");
+
 
 /* ==================== SPILL ==================== */
 

@@ -13,6 +13,9 @@
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
+// GSAP takes over from here. version.js put this on
+document.documentElement.classList.remove("waiting");
+
 // If your device asks for less motion then none of this runs
 gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", (context) => {
   const color = (name) => getComputedStyle(document.documentElement).getPropertyValue(`--${name}`).trim();
