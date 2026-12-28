@@ -26,20 +26,20 @@ html:root {
   --line: #6f667f;
   --text: #ededed;
   --dim: #a8a8a8;
-  --neon: #d4ff00;
-  --purple: #c685ff;
+  --neon: #d8f54b;
+  --purple: #cd9afc;
   --soft: 0.75rem;
 
   /* newer versions of Jellyfin read these */
   --jf-palette-background-default: var(--background);
   --jf-palette-background-paper: var(--surface);
   --jf-palette-primary-main: var(--neon);
-  --jf-palette-primary-mainChannel: 212 255 0;
-  --jf-palette-primary-light: #e2ff57;
-  --jf-palette-primary-dark: #b8de00;
+  --jf-palette-primary-mainChannel: 216 245 75;
+  --jf-palette-primary-light: #e4fa7a;
+  --jf-palette-primary-dark: #bcdb2e;
   --jf-palette-primary-contrastText: var(--background);
   --jf-palette-secondary-main: var(--purple);
-  --jf-palette-secondary-mainChannel: 198 133 255;
+  --jf-palette-secondary-mainChannel: 205 154 252;
   --jf-palette-secondary-contrastText: var(--background);
   --jf-palette-text-primary: var(--text);
   --jf-palette-text-secondary: var(--dim);
@@ -78,7 +78,7 @@ html, .skinHeader { color: var(--text); }
 .button-submit, .button-submit:hover { background: var(--neon); color: var(--background); }
 .raised:focus, .button-submit:focus { background: var(--purple); color: var(--background); }
 .button-link, .button-flat:hover, .buttonActive { color: var(--purple) !important; }
-.paper-icon-button-light:hover:not(:disabled) { background-color: rgb(212 255 0 / 0.15); color: var(--neon); }
+.paper-icon-button-light:hover:not(:disabled) { background-color: rgb(216 245 75 / 0.15); color: var(--neon); }
 
 
 /* ==================== MENUS AND TABS ==================== */

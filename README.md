@@ -52,15 +52,15 @@ Dark is the main one. Soft is the same colors turned down for long days, so far 
 | Moonlight | `text` | `#ededed` | `#dcd8e3` | `#2b2240` | Main text |
 | Dim | `dim` | `#a8a8a8` | `#9a93a5` | `#655879` | Quieter text and symbols |
 | Static | `comment` | `#8b8494` | `#8d859b` | `#7b6a92` | Comments |
-| Neon | `neon` | `#d4ff00` | `#cde46f` | `#d4ff00` | The main color. Buttons and highlights |
-| Lime | `lime` | `#d4ff00` | `#cde46f` | `#4a6300` | Declarations. Neon you can read on a light page |
-| Orchid | `purple` | `#c685ff` | `#c8abe8` | `#6b2fc4` | Links, focus, and control flow |
-| Bubblegum | `pink` | `#f766c6` | `#dfa3c6` | `#a3189b` | Types |
+| Neon | `neon` | `#d8f54b` | `#cde46f` | `#d8f54b` | The main color. Buttons and highlights |
+| Lime | `lime` | `#d8f54b` | `#cde46f` | `#4a6300` | Declarations. Neon you can read on a light page |
+| Orchid | `purple` | `#cd9afc` | `#c8abe8` | `#6b2fc4` | Links, focus, and control flow |
+| Bubblegum | `pink` | `#f988cd` | `#dfa3c6` | `#a3189b` | Types |
 | Taillight | `red` | `#ff6178` | `#ee8f8f` | `#b81f2b` | Errors |
 | Ember | `orange` | `#ff9e4f` | `#e5a87c` | `#9a4300` | Warnings, numbers, and constants |
 | Porch Light | `yellow` | `#ffdf7e` | `#e0cd98` | `#7a5c00` | Parameters and attributes |
 | Mint | `mint` | `#5fe0b0` | `#8fcfb2` | `#0b6b52` | Strings and success |
-| Lagoon | `aqua` | `#49e9f8` | `#78c0c9` | `#00687d` | Properties and keys |
+| Lagoon | `aqua` | `#8af3f2` | `#78c0c9` | `#00687d` | Properties and keys |
 | Skyline | `blue` | `#6fb1ff` | `#8fb8e8` | `#1259b8` | Functions and info |
 
 The same colors are in [palette.json](palette.json).

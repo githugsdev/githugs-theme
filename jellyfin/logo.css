@@ -6,4 +6,4 @@
 */
 
 .pageTitleWithDefaultLogo { width: auto; background-image: none; }
-.pageTitleWithDefaultLogo::before { content: "githugs"; color: #d4ff00; font: 700 1.6rem/1.9rem "Bricolage Grotesque", sans-serif; letter-spacing: -0.05em; }
+.pageTitleWithDefaultLogo::before { content: "githugs"; color: #d8f54b; font: 700 1.6rem/1.9rem "Bricolage Grotesque", sans-serif; letter-spacing: -0.05em; }
