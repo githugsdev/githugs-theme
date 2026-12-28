@@ -98,7 +98,7 @@ Please do. [CONTRIBUTING.md](CONTRIBUTING.md) shows how.
 
 ## Support
 
-If you like it you can [support this project](https://ko-fi.com/githugs).
+If you like it you can [support me on Ko-fi](https://ko-fi.com/githugs).
 
 ## License
 
