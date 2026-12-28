@@ -1,8 +1,8 @@
 /*
   GITHUGS THEME MOTION
-  made by githugs
+  Made by githugs
 
-  all the gsap is in here. the page works fine without it
+  All the GSAP is in here. The page works fine without it
 
   TITLE
   TILES
@@ -13,7 +13,7 @@
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
-// if your device asks for less motion then none of this runs
+// If your device asks for less motion then none of this runs
 gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", (context) => {
   const color = (name) => getComputedStyle(document.documentElement).getPropertyValue(`--${name}`).trim();
   const RAINBOW = ["neon", "mint", "aqua", "blue", "purple", "pink", "red", "orange", "yellow"];
@@ -21,7 +21,7 @@ gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", (context) => {
 
   /* ==================== TITLE ==================== */
 
-  // each letter tries on a color before it settles
+  // Each letter tries on a color before it settles
   const title = document.querySelector("h1");
   gsap.set(title, { autoAlpha: 0 });
 
@@ -42,7 +42,7 @@ gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", (context) => {
 
   gsap.from(insides, { y: -60, scale: 0, duration: 0.9, delay: 0.2, ease: "back.out(1.8)", stagger: { each: 0.05, from: "random" } });
 
-  // group hug
+  // Group hug
   function hug({ target }) {
     const hugged = target.closest("#tiles span");
     if (!hugged) return;
@@ -63,7 +63,7 @@ gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", (context) => {
 
   /* ==================== CODE ==================== */
 
-  // starts plain and the theme paints it in
+  // Starts plain and the theme paints it in
   gsap.from("pre i", {
     color: () => color("text"),
     duration: 0.4,
@@ -92,7 +92,7 @@ gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", (context) => {
 
   /* ==================== COPYING ==================== */
 
-  // little bits of the color you copied
+  // Little bits of the color you copied
   function pop({ detail: { button, hex } }) {
     const { left, top, width, height } = button.querySelector(".dot").getBoundingClientRect();
     const bits = Array.from({ length: 14 }, () => {

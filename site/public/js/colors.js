@@ -1,8 +1,8 @@
 /*
   GITHUGS THEME COLORS
-  made by githugs
+  Made by githugs
 
-  makes the color list from palette.json so there's only one place to change them
+  Makes the color list from palette.json so there's only one place to change them
 
   PAGE
   LIST

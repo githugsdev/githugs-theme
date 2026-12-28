@@ -1,8 +1,8 @@
 /*
   GITHUGS THEME STARS
-  made by githugs
+  Made by githugs
 
-  puts the github star count in the bar once there's enough to show off
+  Puts the GitHub star count in the bar once there's enough to show off
 */
 
 const ENOUGH = 10;

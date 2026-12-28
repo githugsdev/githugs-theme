@@ -1,8 +1,8 @@
 /*
   GITHUGS FOR JELLYFIN
-  made by githugs
+  Made by githugs
 
-  goes on top of the Dark theme
+  Goes on top of the Dark theme
 
   COLORS
   FONTS
@@ -30,7 +30,7 @@ html:root {
   --purple: #cd9afc;
   --soft: 0.75rem;
 
-  /* newer versions of Jellyfin read these */
+  /* Newer versions of Jellyfin read these */
   --jf-palette-background-default: var(--background);
   --jf-palette-background-paper: var(--surface);
   --jf-palette-primary-main: var(--neon);

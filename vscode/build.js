@@ -1,8 +1,8 @@
 /*
   GITHUGS FOR VS CODE
-  made by githugs
+  Made by githugs
 
-  makes the three theme files from palette.json and gives githugs.dev a fresh copy. run it with node build.js
+  Makes the three theme files from palette.json and gives githugs.dev a fresh copy. Run it with node build.js
 
   CODE COLORS
   SMARTER CODE COLORS
@@ -18,7 +18,7 @@ const palette = require("../palette.json");
 
 /* ==================== CODE COLORS ==================== */
 
-// [what it is, the color, how it looks, where vs code finds it]
+// [What it is, the color, how it looks, where VS Code finds it]
 const code = (c) => [
   ["Comments", c.comment, "italic", ["comment", "punctuation.definition.comment", "string.quoted.docstring"]],
   ["Plain text and variables", c.text, "", ["source", "text", "variable", "variable.other", "support.variable"]],
@@ -77,7 +77,7 @@ const code = (c) => [
 
 /* ==================== SMARTER CODE COLORS ==================== */
 
-// some languages tell vs code exactly what a word is. same colors as above
+// Some languages tell VS Code exactly what a word is. Same colors as above
 const smart = (c) => ({
   class: c.pink,
   interface: { foreground: c.pink, italic: true },
@@ -110,14 +110,14 @@ const smart = (c) => ({
 
 const NOTHING = "#00000000";
 
-// main is the color for whats picked. on is the text that goes on top of it
+// Main is the color for what's picked. On is the text that goes on top of it
 const editor = (c, dark) => {
   const main = dark ? c.neon : c.purple;
   const on = dark ? c.background : c.surface;
   const see = (color, amount) => color + Math.round(amount * 255).toString(16).padStart(2, "0");
 
   return {
-    // basics
+    // Basics
     foreground: c.text,
     descriptionForeground: c.dim,
     disabledForeground: c.comment,
@@ -137,7 +137,7 @@ const editor = (c, dark) => {
     "textBlockQuote.border": c.purple,
     "textSeparator.foreground": c.line,
 
-    // buttons and boxes
+    // Buttons and boxes
     "button.background": c.neon,
     "button.foreground": dark ? c.background : c.text,
     "button.hoverBackground": see(c.neon, 0.85),
@@ -175,7 +175,7 @@ const editor = (c, dark) => {
     "scrollbarSlider.hoverBackground": see(c.line, 0.6),
     "scrollbarSlider.activeBackground": see(c.purple, 0.6),
 
-    // lists
+    // Lists
     "list.activeSelectionBackground": c.raised,
     "list.activeSelectionForeground": c.text,
     "list.activeSelectionIconForeground": c.text,
@@ -195,7 +195,7 @@ const editor = (c, dark) => {
     "listFilterWidget.noMatchesOutline": c.red,
     "tree.indentGuidesStroke": c.line,
 
-    // the frame around everything
+    // The frame around everything
     "activityBar.background": c.background,
     "activityBar.foreground": main,
     "activityBar.inactiveForeground": c.dim,
@@ -247,7 +247,7 @@ const editor = (c, dark) => {
     "menubar.selectionBackground": c.raised,
     "menubar.selectionForeground": c.text,
 
-    // tabs
+    // Tabs
     "editorGroup.border": c.raised,
     "editorGroup.dropBackground": see(c.purple, 0.25),
     "editorGroupHeader.tabsBackground": c.background,
@@ -269,7 +269,7 @@ const editor = (c, dark) => {
     "breadcrumb.activeSelectionForeground": c.lime,
     "breadcrumbPicker.background": c.surface,
 
-    // where you type
+    // Where you type
     "editor.background": c.background,
     "editor.foreground": c.text,
     "editorCursor.foreground": main,
@@ -315,7 +315,7 @@ const editor = (c, dark) => {
     "editorGutter.deletedBackground": c.red,
     "editorGutter.foldingControlForeground": c.dim,
 
-    // brackets that match get the same color
+    // Brackets that match get the same color
     "editorBracketMatch.background": see(c.purple, 0.25),
     "editorBracketMatch.border": c.purple,
     "editorBracketHighlight.foreground1": c.purple,
@@ -326,7 +326,7 @@ const editor = (c, dark) => {
     "editorBracketHighlight.foreground6": c.blue,
     "editorBracketHighlight.unexpectedBracket.foreground": c.red,
 
-    // mistakes and marks on the scrollbar
+    // Mistakes and marks on the scrollbar
     "editorError.foreground": c.red,
     "editorWarning.foreground": c.orange,
     "editorInfo.foreground": c.blue,
@@ -345,7 +345,7 @@ const editor = (c, dark) => {
     "problemsWarningIcon.foreground": c.orange,
     "problemsInfoIcon.foreground": c.blue,
 
-    // popups
+    // Popups
     "editorWidget.background": c.surface,
     "editorWidget.foreground": c.text,
     "editorWidget.border": c.line,
@@ -396,7 +396,7 @@ const editor = (c, dark) => {
     "banner.foreground": c.text,
     "banner.iconForeground": c.blue,
 
-    // before and after
+    // Before and after
     "diffEditor.insertedTextBackground": see(c.mint, dark ? 0.22 : 0.2),
     "diffEditor.insertedLineBackground": see(c.mint, 0.1),
     "diffEditor.removedTextBackground": see(c.red, dark ? 0.28 : 0.2),
@@ -418,7 +418,7 @@ const editor = (c, dark) => {
     "gitDecoration.submoduleResourceForeground": c.purple,
     "gitDecoration.ignoredResourceForeground": c.comment,
 
-    // panel and terminal
+    // Panel and terminal
     "panel.background": c.background,
     "panel.border": c.raised,
     "panelTitle.activeBorder": main,
@@ -452,7 +452,7 @@ const editor = (c, dark) => {
     "terminalCommandDecoration.successBackground": c.mint,
     "terminalCommandDecoration.errorBackground": c.red,
 
-    // debugging and tests
+    // Debugging and tests
     "debugToolBar.background": c.surface,
     "debugToolBar.border": c.line,
     "debugIcon.breakpointForeground": c.red,
@@ -472,7 +472,7 @@ const editor = (c, dark) => {
     "testing.iconQueued": c.orange,
     "testing.runAction": c.mint,
 
-    // settings, minimap, and the welcome page
+    // Settings, minimap, and the welcome page
     "settings.headerForeground": c.text,
     "settings.modifiedItemIndicator": c.lime,
     "minimap.background": c.background,
@@ -496,7 +496,7 @@ const editor = (c, dark) => {
     "charts.foreground": c.text,
     "charts.lines": c.line,
 
-    // icons in the outline and suggestions match the code
+    // Icons in the outline and suggestions match the code
     ...Object.fromEntries(Object.entries({
       array: c.orange, boolean: c.orange, class: c.pink, constant: c.orange, constructor: c.blue, enumerator: c.pink, enumeratorMember: c.orange, event: c.purple, field: c.aqua, function: c.blue, interface: c.pink, key: c.aqua, keyword: c.lime, method: c.blue, module: c.pink, namespace: c.pink, null: c.orange, number: c.orange, object: c.pink, operator: c.dim, property: c.aqua, string: c.mint, struct: c.pink, typeParameter: c.pink, variable: c.text,
     }).map(([kind, color]) => [`symbolIcon.${kind}Foreground`, color])),
@@ -523,5 +523,5 @@ for (const [version, name] of Object.entries(VERSIONS)) {
   fs.writeFileSync(path.join(__dirname, `themes/githugs-${version}.json`), `${JSON.stringify(theme, null, 2)}\n`);
 }
 
-// githugs.dev shows the same colors
+// Keeps githugs.dev on the same colors
 fs.copyFileSync(path.join(__dirname, "../palette.json"), path.join(__dirname, "../site/public/palette.json"));

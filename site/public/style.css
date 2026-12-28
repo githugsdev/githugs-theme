@@ -1,6 +1,6 @@
 /*
   GITHUGS THEME
-  made by githugs
+  Made by githugs
 
   FONTS
   VARIABLES
@@ -24,7 +24,7 @@
 
 /* ==================== VARIABLES ==================== */
 
-/* same as palette.json */
+/* Same as palette.json */
 :root {
   --background: #0a0a0a;
   --surface: #1c1922;
@@ -75,7 +75,7 @@
   --on-neon: #131118;
 }
 
-/* neon is too light to read on pink so its only a background here */
+/* Neon is too light to read on pink so it's only a background here */
 :root[data-version="light"] {
   --background: #fff8fc;
   --surface: #ffffff;
@@ -106,7 +106,7 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 
-/* turns off double tap zoom. pinch still works */
+/* Turns off double tap zoom. Pinch still works */
 html { touch-action: manipulation; }
 
 body {

@@ -1,8 +1,8 @@
 /*
   GITHUGS THEME VERSIONS
-  made by githugs
+  Made by githugs
 
-  dark, soft, or light. runs first so the page never flashes the wrong one
+  Dark, soft, or light. Runs first so the page never flashes the wrong one
 
   PICK
   SPILL
@@ -15,7 +15,7 @@
 const root = document.documentElement;
 const deviceDark = matchMedia("(prefers-color-scheme: dark)");
 
-// goes with the device until you pick one
+// Goes with the device until you pick one
 function version() {
   let saved = null;
   try { saved = localStorage.getItem("githugs-version"); } catch {}
@@ -35,7 +35,7 @@ root.dataset.version = version();
 
 /* ==================== SPILL ==================== */
 
-// the new colors spill out from the button you pressed
+// The new colors spill out from the button you pressed
 function spill(name, button) {
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (still || !document.startViewTransition) return wear(name);
