@@ -71,7 +71,7 @@ function draw() {
 find.addEventListener("input", draw);
 document.addEventListener("version", draw);
 
-fetch("/palette.json")
+fetch("/theme/palette.json")
   .then((answer) => answer.json())
   .then((json) => { palette = json; draw(); document.dispatchEvent(new Event("colors")); })
   .catch(() => { note.textContent = "The colors didn't load. Try refreshing."; });

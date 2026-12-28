@@ -3,8 +3,8 @@ compatibility_date = "2026-12-01"
 workers_dev = false
 preview_urls = false
 
-# Only githugs.dev itself. My other apps have their own addresses under it
-routes = [{ pattern = "githugs.dev/*", zone_name = "githugs.dev" }]
+# Only githugs.dev/theme. The home page is in its own repo
+routes = [{ pattern = "githugs.dev/theme*", zone_name = "githugs.dev" }]
 
 [assets]
 directory = "./public"
