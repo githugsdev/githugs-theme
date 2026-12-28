@@ -2,7 +2,7 @@
 GITHUGS FOR TERMINAL
 Made by githugs
 
-Makes the three Mac Terminal files from palette.json and gives githugs.dev/theme a fresh copy of the Raspberry Pi one.
+Makes the three Mac Terminal files from palette.json.
 Run it with python3 build.py
 
 COLORS
@@ -12,12 +12,11 @@ BUILD
 
 import json
 import plistlib
-import shutil
 from pathlib import Path
 
 HERE = Path(__file__).parent
-ROOT = HERE.parent
-palette = json.loads((ROOT / "palette.json").read_text())
+ROOT = HERE.parent.parent
+palette = json.loads((ROOT / "design/palette.json").read_text())
 
 
 # ==================== COLORS ====================
@@ -90,6 +89,3 @@ for version in ("dark", "soft", "light"):
     file = HERE / f"{name}.terminal"
     file.write_bytes(plistlib.dumps(mac_theme(name, palette[version], version == "light")))
     print(f"Made {file.name}")
-
-shutil.copyfile(ROOT / "raspberry-pi/githugs.sh", ROOT / "site/public/theme/pi.sh")
-print("Copied the Raspberry Pi one to the site")

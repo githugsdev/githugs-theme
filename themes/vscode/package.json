@@ -7,7 +7,7 @@
   "license": "MIT",
   "icon": "icon.png",
   "galleryBanner": { "color": "#0a0a0a", "theme": "dark" },
-  "repository": { "type": "git", "url": "https://github.com/githugsdev/githugs-theme.git", "directory": "vscode" },
+  "repository": { "type": "git", "url": "https://github.com/githugsdev/githugs-theme.git", "directory": "themes/vscode" },
   "engines": { "vscode": "^1.80.0" },
   "categories": ["Themes"],
   "keywords": ["theme", "dark theme", "light theme", "neon", "githugs"],
