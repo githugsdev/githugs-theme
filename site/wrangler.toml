@@ -1,0 +1,10 @@
+name = "githugs-theme"
+compatibility_date = "2026-12-01"
+workers_dev = false
+preview_urls = false
+
+# only githugs.dev itself. my other apps have their own addresses under it
+routes = [{ pattern = "githugs.dev/*", zone_name = "githugs.dev" }]
+
+[assets]
+directory = "./public"

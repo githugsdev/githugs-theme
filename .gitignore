@@ -4,3 +4,4 @@ node_modules
 *.crx
 web-ext-artifacts
 *.vsix
+.wrangler

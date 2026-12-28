@@ -1,0 +1,244 @@
+/*
+  GITHUGS THEME
+  made by githugs
+
+  FONTS
+  VARIABLES
+  BASE
+  STRIPE
+  BAR
+  TOP
+  VERSIONS
+  CODE
+  COLORS
+  GET IT
+  BOTTOM
+*/
+
+
+/* ==================== FONTS ==================== */
+
+@font-face { font-family: Read; src: url(fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: Cute; src: url(fonts/bricolage-grotesque-latin-opsz-normal.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+
+
+/* ==================== VARIABLES ==================== */
+
+/* same as palette.json */
+:root {
+  --background: #0a0a0a;
+  --surface: #1c1922;
+  --raised: #2b2634;
+  --line: #6f667f;
+  --text: #ededed;
+  --dim: #a8a8a8;
+  --comment: #8b8494;
+  --neon: #d8f54b;
+  --lime: #d8f54b;
+  --purple: #cd9afc;
+  --pink: #f988cd;
+  --red: #ff6178;
+  --orange: #ff9e4f;
+  --yellow: #ffdf7e;
+  --mint: #5fe0b0;
+  --aqua: #8af3f2;
+  --blue: #6fb1ff;
+  --on-neon: #0a0a0a;
+  --title: var(--neon);
+
+  --read: Read, system-ui, sans-serif;
+  --cute: Cute, system-ui, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --round: 0.75rem;
+
+  color-scheme: dark;
+}
+
+:root[data-version="soft"] {
+  --background: #131118;
+  --surface: #1f1b27;
+  --raised: #2c2736;
+  --line: #6f667f;
+  --text: #dcd8e3;
+  --dim: #9a93a5;
+  --comment: #8d859b;
+  --neon: #cde46f;
+  --lime: #cde46f;
+  --purple: #c8abe8;
+  --pink: #dfa3c6;
+  --red: #ee8f8f;
+  --orange: #e5a87c;
+  --yellow: #e0cd98;
+  --mint: #8fcfb2;
+  --aqua: #78c0c9;
+  --blue: #8fb8e8;
+  --on-neon: #131118;
+}
+
+/* neon is too light to read on pink so its only a background here */
+:root[data-version="light"] {
+  --background: #fff8fc;
+  --surface: #ffffff;
+  --raised: #f1e4f4;
+  --line: #8b7a9e;
+  --text: #2b2240;
+  --dim: #655879;
+  --comment: #7b6a92;
+  --neon: #d8f54b;
+  --lime: #4a6300;
+  --purple: #6b2fc4;
+  --pink: #a3189b;
+  --red: #b81f2b;
+  --orange: #9a4300;
+  --yellow: #7a5c00;
+  --mint: #0b6b52;
+  --aqua: #00687d;
+  --blue: #1259b8;
+  --on-neon: #2b2240;
+  --title: var(--text);
+
+  color-scheme: light;
+}
+
+
+/* ==================== BASE ==================== */
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+/* turns off double tap zoom. pinch still works */
+html { touch-action: manipulation; }
+
+body {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 0 max(1.25rem, env(safe-area-inset-right)) 3rem max(1.25rem, env(safe-area-inset-left));
+  background: var(--background);
+  color: var(--text);
+  font: 400 1.0625rem/1.55 var(--read);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2 { color: var(--title); font-family: var(--cute); letter-spacing: -0.04em; text-wrap: balance; }
+h2 { margin: 0 0 0.5rem; font-size: clamp(2rem, 8vw, 3rem); line-height: 1.05; }
+p { margin: 0 0 1rem; }
+a { color: var(--purple); text-underline-offset: 4px; }
+button, input { font: inherit; color: inherit; }
+section { margin-top: 4.5rem; scroll-margin-top: 5rem; }
+:focus-visible { outline: 3px solid var(--purple); outline-offset: 3px; }
+.hide { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+
+/* ==================== STRIPE ==================== */
+
+#stripe { position: fixed; inset: 0 0 auto; z-index: 3; display: flex; height: 4px; transform: scaleX(0); transform-origin: left; }
+#stripe i { flex: 1; background: currentColor; }
+
+
+/* ==================== BAR ==================== */
+
+nav { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 0.25rem; padding: max(0.875rem, env(safe-area-inset-top)) 0 0.75rem; background: var(--background); }
+.logo { margin-right: auto; color: var(--title); font: 700 1.5rem/1 var(--cute); letter-spacing: -0.05em; text-decoration: none; }
+.icon { display: flex; align-items: center; justify-content: center; gap: 0.4rem; flex: none; min-width: 2.75rem; height: 2.75rem; padding: 0 0.5rem; border-radius: var(--round); color: var(--text); text-decoration: none; }
+.icon:hover { background: var(--surface); }
+.icon svg { flex: none; width: 1.5rem; height: 1.5rem; fill: currentColor; }
+.icon span:empty { display: none; }
+.big { margin-left: 0.5rem; padding: 0.6rem 1.1rem; border-radius: var(--round); background: var(--neon); color: var(--on-neon); font-weight: 600; text-decoration: none; white-space: nowrap; }
+
+@media (max-width: 440px) {
+  .icon span { display: none; }
+}
+
+@media (max-width: 360px) {
+  nav { gap: 0; }
+  .logo { font-size: 1.25rem; }
+  .icon { min-width: 2.5rem; padding: 0; }
+  .big { margin-left: 0.25rem; padding: 0.6rem 0.75rem; font-size: 0.9375rem; }
+}
+
+
+/* ==================== TOP ==================== */
+
+header { display: grid; gap: 2rem; align-items: center; padding: 2.5rem 0 2.5rem; }
+h1 { margin: 0 0 1rem; font-size: clamp(3.25rem, 16vw, 6rem); line-height: 0.95; }
+header p { max-width: 30rem; margin: 0; font-size: 1.125rem; }
+
+#tiles { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.5rem; touch-action: manipulation; }
+#tiles span { display: block; aspect-ratio: 1; cursor: pointer; }
+#tiles i { display: block; height: 100%; border-radius: 28%; background: currentColor; }
+
+@media (min-width: 800px) {
+  header { grid-template-columns: 1.35fr 1fr; gap: 3rem; padding: 4rem 0 4.5rem; }
+  #tiles { grid-template-columns: repeat(4, 1fr); gap: 0.75rem; }
+}
+
+
+/* ==================== VERSIONS ==================== */
+
+#versions { display: flex; gap: 0.25rem; width: fit-content; margin: 0 0 1rem; padding: 0.25rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--surface); }
+#versions legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#versions input { position: absolute; opacity: 0; }
+#versions span { display: grid; place-items: center; min-height: 2.75rem; padding: 0 1.25rem; border-radius: var(--round); cursor: pointer; }
+#versions input:checked + span { background: var(--neon); color: var(--on-neon); font-weight: 600; }
+#versions input:focus-visible + span { outline: 3px solid var(--purple); outline-offset: 3px; }
+
+
+/* js/version.js does the spill so the browser's own fade stays off */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+
+
+/* ==================== CODE ==================== */
+
+pre { margin: 0; padding: 1.25rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--surface); font: 0.875rem/1.7 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+pre code { font: inherit; }
+pre i { font-style: normal; }
+.text { color: var(--text); }
+.comment { color: var(--comment); }
+pre .comment { font-style: italic; }
+.neon { color: var(--neon); }
+.lime { color: var(--lime); }
+.purple { color: var(--purple); }
+.pink { color: var(--pink); }
+.red { color: var(--red); }
+.orange { color: var(--orange); }
+.yellow { color: var(--yellow); }
+.mint { color: var(--mint); }
+.aqua { color: var(--aqua); }
+.blue { color: var(--blue); }
+
+
+/* ==================== COLORS ==================== */
+
+#find { width: 100%; min-height: 3rem; padding: 0.5rem 1rem; border: 1px solid var(--line); border-radius: var(--round); background: var(--surface); appearance: none; }
+#find::placeholder { color: var(--dim); opacity: 1; }
+
+#colors { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0.25rem; margin: 0.75rem -0.5rem 0; padding: 0; list-style: none; }
+#colors button { display: flex; align-items: center; gap: 0.875rem; width: 100%; padding: 0.5rem; border: 0; border-radius: 1rem; background: none; text-align: left; cursor: pointer; }
+#colors button:hover { background: var(--surface); }
+#colors span { flex: 1; min-width: 0; }
+#colors b { display: block; font-weight: 600; line-height: 1.3; }
+#colors small { display: block; color: var(--dim); font-size: 0.9375rem; line-height: 1.3; }
+
+.dot { flex: none; width: 3rem; height: 3rem; stroke: var(--line); stroke-width: 1; }
+.mark { flex: none; width: 1.25rem; height: 1.25rem; fill: var(--dim); }
+.bit { position: fixed; z-index: 4; width: 0.75rem; height: 0.75rem; border-radius: 28%; pointer-events: none; }
+#note { min-height: 1.55em; margin: 0.75rem 0; }
+
+
+/* ==================== GET IT ==================== */
+
+details { margin-bottom: 0.5rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--surface); }
+summary { display: flex; align-items: center; gap: 0.75rem; padding: 0.875rem 1.125rem; border-radius: 1rem; font-weight: 600; cursor: pointer; }
+summary::-webkit-details-marker { display: none; }
+summary svg { flex: none; width: 1.75rem; height: 1.75rem; fill: var(--purple); }
+summary::after { content: "+"; margin-left: auto; color: var(--dim); font-size: 1.5rem; line-height: 1; }
+[open] > summary::after { content: "\2212"; }
+details ol { display: grid; gap: 0.5rem; margin: 0; padding: 0 1.125rem 1rem 2.5rem; }
+details p { margin: 0; padding: 0 1.125rem 1rem; color: var(--dim); }
+details code { padding: 0.15rem 0.4rem; border-radius: 0.4rem; background: var(--raised); font: 0.875rem/1.6 var(--mono); overflow-wrap: anywhere; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+
+
+/* ==================== BOTTOM ==================== */
+
+footer { margin-top: 4rem; color: var(--dim); }
+footer a { color: inherit; }

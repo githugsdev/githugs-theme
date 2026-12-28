@@ -2,7 +2,7 @@
   GITHUGS FOR VS CODE
   made by githugs
 
-  makes the three theme files from palette.json. run it with node build.js
+  makes the three theme files from palette.json and gives githugs.dev a fresh copy. run it with node build.js
 
   CODE COLORS
   SMARTER CODE COLORS
@@ -522,3 +522,6 @@ for (const [version, name] of Object.entries(VERSIONS)) {
   };
   fs.writeFileSync(path.join(__dirname, `themes/githugs-${version}.json`), `${JSON.stringify(theme, null, 2)}\n`);
 }
+
+// githugs.dev shows the same colors
+fs.copyFileSync(path.join(__dirname, "../palette.json"), path.join(__dirname, "../site/public/palette.json"));
