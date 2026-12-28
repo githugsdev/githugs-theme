@@ -11,6 +11,8 @@ See it at [githugs.dev/theme](https://githugs.dev/theme). That page is in the [s
 | Chrome, Brave, and Edge | [chrome](chrome) |
 | Firefox | [firefox](firefox) |
 | VS Code | [vscode](vscode) |
+| Mac Terminal | [terminal](terminal) |
+| Raspberry Pi terminal | [raspberry-pi](raspberry-pi) |
 | Jellyfin | [jellyfin](jellyfin) |
 
 ## Chrome, Brave, and Edge
@@ -32,6 +34,24 @@ Firefox takes it off when you restart because it only keeps add-ons that Mozilla
 ## VS Code
 
 The steps and what each color means are in [vscode/README.md](vscode/README.md).
+
+## Mac Terminal
+
+1. Download this repo and unzip it.
+2. Open Terminal, press Cmd+comma, and click **Profiles**.
+3. Click the circle with the three dots at the bottom of the list and pick **Import**.
+4. Open the `terminal` folder and pick a version.
+5. Click **Default** so new windows use it.
+
+## Raspberry Pi terminal
+
+This is for LXTerminal, the one that comes with Raspberry Pi OS. Run this on your Pi:
+
+```
+curl -fsSL https://githugs.dev/theme/pi.sh | bash
+```
+
+Then close every terminal window and open a new one. Put `-s soft` or `-s light` at the end for the other versions. `-s undo` puts your old colors back. [Read the script](raspberry-pi/githugs.sh) before you run it if you want to see what it does.
 
 ## Jellyfin
 
