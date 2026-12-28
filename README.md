@@ -27,7 +27,7 @@ Every color and what it's for is in [design/palette.md](design/palette.md). The 
 
 Please do. [CONTRIBUTING.md](CONTRIBUTING.md) shows how.
 
-## Support
+## Support my projects
 
 If you like it you can [support me on Ko-fi](https://ko-fi.com/githugs).
 
