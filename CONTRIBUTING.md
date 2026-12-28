@@ -1,6 +1,6 @@
 # Contributing
 
-Want GitHugs in an app that isn't here yet? Add it.
+Here's how to add GitHugs to an app that isn't here yet.
 
 1. Make a folder with the app's name in lowercase and dashes like `windows-terminal`.
 2. Use the colors from `palette.json`. If the app needs a shade that isn't there then pick the closest one.

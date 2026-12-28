@@ -59,7 +59,7 @@ Then close every terminal window and open a new one. Put `-s soft` or `-s light`
 2. Go to Dashboard then Branding and paste [githugs.css](jellyfin/githugs.css) into **Custom CSS**.
 3. Save and refresh.
 
-Want your own name where the logo goes? Paste [logo.css](jellyfin/logo.css) under it and change the word.
+To put your own name where the logo goes paste [logo.css](jellyfin/logo.css) under it and change the word.
 
 ## The palette
 
