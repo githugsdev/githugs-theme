@@ -1,6 +1,6 @@
 # Starship
 
-A little prompt with a heart that turns red when something breaks. Try it at [githugs.dev/starship](https://githugs.dev/starship).
+A little prompt with a heart that turns red when something breaks. See it at [githugs.dev/starship](https://githugs.dev/starship).
 
 The colors come from your terminal, so put GitHugs on your terminal first.
 
