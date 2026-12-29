@@ -1,6 +1,6 @@
 # GitHugs theme
 
-Near black with neon and purple. The light version is soft pink with purple. One palette you can use anywhere.
+Neon green and orchid purple in the dark. Bubblegum pink when the lights are on. One palette you can use anywhere.
 
 See it at [githugs.dev/theme](https://githugs.dev/theme).
 

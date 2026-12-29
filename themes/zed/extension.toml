@@ -3,5 +3,5 @@ name = "GitHugs Theme"
 version = "1.0.0"
 schema_version = 1
 authors = ["GitHugs <githugs@proton.me>"]
-description = "Near black with neon and purple. Comes in dark, soft, and light."
+description = "Neon green and orchid purple in the dark. Bubblegum pink when the lights are on."
 repository = "https://github.com/githugsdev/githugs-theme"

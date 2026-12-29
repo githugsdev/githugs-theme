@@ -1,10 +1,10 @@
 # GitHugs for VS Code
 
-Near black with neon and purple. Every part of your code gets its own color.
+Neon green and orchid purple in the dark. Bubblegum pink when the lights are on. Every part of your code gets its own color.
 
-- **GitHugs Dark:** bright on near black
-- **GitHugs Soft:** the same colors turned down
-- **GitHugs Light:** purple and pink on a soft white
+- **GitHugs Dark:** the lights are off and the neon is on
+- **GitHugs Soft:** the same colors on a dimmer
+- **GitHugs Light:** bubblegum pink and purple with the lights on
 
 | Color | What it's for |
 | --- | --- |
