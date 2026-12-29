@@ -1,0 +1,834 @@
+<!doctype html>
+<!--
+  GITHUGS FOR TUMBLR
+  Made by githugs
+  https://githugs.dev/theme
+
+  OPTIONS
+  FONTS
+  STYLES
+  LIGHT AND DARK
+  ICONS
+  SIDE
+  POSTS
+  BOTTOM
+-->
+<html lang="en" data-version="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{Title}{block:PostSummary} | {PostSummary}{/block:PostSummary}</title>
+  {block:Description}<meta name="description" content="{MetaDescription}">{/block:Description}
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="{Favicon}">
+  <link rel="alternate" type="application/rss+xml" title="{Title}" href="{RSS}">
+
+  <!-- OPTIONS. These show up in the customizer -->
+  <meta name="text:First link name" content="">
+  <meta name="text:First link address" content="">
+  <meta name="text:Second link name" content="">
+  <meta name="text:Second link address" content="">
+  <meta name="text:Third link name" content="">
+  <meta name="text:Third link address" content="">
+  <meta name="text:Fourth link name" content="">
+  <meta name="text:Fourth link address" content="">
+  <meta name="if:Show header picture" content="0">
+  <meta name="if:Show search" content="1">
+  <meta name="if:Show tags" content="1">
+
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=atkinson-hyperlegible-next:400,600,700|bricolage-grotesque:700,800&display=swap">
+
+  <!-- STYLES -->
+  <style>
+    /* ==================== COLORS ==================== */
+
+    :root {
+      --background: #0a0a0a;
+      --surface: #1c1922;
+      --raised: #2b2634;
+      --line: #6f667f;
+      --text: #ededed;
+      --dim: #a8a8a8;
+      --title: #d8f54b;
+      --link: #cd9afc;
+
+      --neon: #d8f54b;
+      --orchid: #cd9afc;
+      --bubblegum: #f988cd;
+      --lagoon: #8af3f2;
+      --ember: #ff9e4f;
+      --mint: #5fe0b0;
+      --skyline: #6fb1ff;
+      --porch-light: #ffdf7e;
+      --taillight: #ff6178;
+      --on-color: #0a0a0a;
+
+      --read: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+      --cute: "Bricolage Grotesque", system-ui, sans-serif;
+      --round: 1.5rem;
+
+      color-scheme: dark;
+    }
+
+    :root[data-version="light"] {
+      --background: #fff8fc;
+      --surface: #ffffff;
+      --raised: #f1e4f4;
+      --line: #8b7a9e;
+      --text: #2b2240;
+      --dim: #655879;
+      --title: #2b2240;
+      --link: #6b2fc4;
+      --on-color: #2b2240;
+
+      color-scheme: light;
+    }
+
+    /* ==================== BASE ==================== */
+
+    * {
+      box-sizing: border-box;
+    }
+
+    /* Turns off double tap zoom. Pinch still works */
+    html {
+      touch-action: manipulation;
+      -webkit-text-size-adjust: 100%;
+    }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 400 1.0625rem/1.6 var(--read);
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, p, figure {
+      margin: 0;
+    }
+    h1, h2, h3 {
+      font-family: var(--cute);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+      text-wrap: balance;
+    }
+    a {
+      color: var(--link);
+      text-underline-offset: 3px;
+    }
+    a:hover {
+      color: var(--text);
+    }
+    img, video, iframe {
+      max-width: 100%;
+    }
+    img, video {
+      height: auto;
+    }
+    svg {
+      fill: currentColor;
+    }
+    :focus-visible {
+      outline: 3px solid var(--link);
+      outline-offset: 3px;
+    }
+    .hide {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+
+    #page {
+      display: grid;
+      gap: 3rem;
+      max-width: 72rem;
+      margin: 0 auto;
+      padding: max(1.25rem, env(safe-area-inset-top)) 1.25rem 4rem;
+    }
+    #page > * {
+      min-width: 0;
+    }
+
+    /* ==================== SIDE ==================== */
+
+    #side {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.25rem;
+      align-content: start;
+      justify-items: start;
+    }
+    #header-image {
+      display: block;
+      width: 100%;
+      max-height: 14rem;
+      object-fit: cover;
+      border-radius: var(--round);
+    }
+    #avatar {
+      display: block;
+      width: 5rem;
+      height: 5rem;
+      border-radius: 1.25rem;
+    }
+    #avatar.circle {
+      border-radius: 50%;
+    }
+    h1 {
+      font-size: clamp(3rem, 15vw, 5.5rem);
+      line-height: 0.9;
+      letter-spacing: -0.06em;
+    }
+    h1 a, h1 a:hover {
+      color: var(--title);
+      text-decoration: none;
+    }
+    #description {
+      max-width: 34rem;
+      font-size: 1.1875rem;
+      line-height: 1.45;
+      text-wrap: pretty;
+    }
+
+    #links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    #links a, .button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-height: 2.75rem;
+      padding: 0.375rem 1rem;
+      border-radius: 0.875rem;
+      background: var(--surface);
+      color: var(--text);
+      font: 600 1rem/1.2 var(--read);
+      text-decoration: none;
+    }
+    :root[data-version="light"] #links a {
+      background: var(--raised);
+    }
+    #links a:hover {
+      background: var(--neon);
+      color: var(--on-color);
+    }
+
+    #tools {
+      display: flex;
+      gap: 0.5rem;
+      width: 100%;
+      max-width: 24rem;
+    }
+    #tools form {
+      display: flex;
+      flex: 1;
+      min-width: 0;
+      border: 2px solid var(--line);
+      border-radius: 0.875rem;
+    }
+    #tools form:focus-within {
+      border-color: var(--link);
+    }
+    #tools input {
+      flex: 1;
+      min-width: 0;
+      padding: 0.5rem 0 0.5rem 0.875rem;
+      border: 0;
+      outline: 0;
+      background: none;
+      color: var(--text);
+      font: 400 1rem/1.2 var(--read);
+    }
+    #tools input::placeholder {
+      color: var(--dim);
+      opacity: 1;
+    }
+    #tools button {
+      display: grid;
+      flex: none;
+      place-items: center;
+      width: 2.75rem;
+      height: 2.75rem;
+      padding: 0;
+      border: 0;
+      border-radius: 0.75rem;
+      background: none;
+      color: var(--text);
+      cursor: pointer;
+    }
+    #tools button:hover {
+      color: var(--link);
+    }
+    #tools svg {
+      width: 1.5rem;
+      height: 1.5rem;
+    }
+
+    /* ==================== POSTS ==================== */
+
+    #posts {
+      display: grid;
+      gap: 1.5rem;
+      align-content: start;
+    }
+    #posts > * {
+      min-width: 0;
+    }
+    .where {
+      font-size: 2rem;
+    }
+
+    /* Every post borrows the next color */
+    article {
+      --color: var(--neon);
+      display: grid;
+      gap: 1rem;
+      padding: 1.25rem;
+      border-radius: var(--round);
+      background: var(--surface);
+      overflow-wrap: anywhere;
+    }
+    article > * {
+      min-width: 0;
+    }
+    article:nth-of-type(7n + 2) { --color: var(--bubblegum); }
+    article:nth-of-type(7n + 3) { --color: var(--lagoon); }
+    article:nth-of-type(7n + 4) { --color: var(--ember); }
+    article:nth-of-type(7n + 5) { --color: var(--orchid); }
+    article:nth-of-type(7n + 6) { --color: var(--mint); }
+    article:nth-of-type(7n + 7) { --color: var(--porch-light); }
+
+    article h2 {
+      font-size: 1.875rem;
+    }
+    article h2 a {
+      color: inherit;
+      text-decoration: none;
+    }
+    article h2 a:hover {
+      color: var(--link);
+    }
+    .pinned {
+      justify-self: start;
+      padding: 0.25rem 0.75rem;
+      border-radius: 0.625rem;
+      background: var(--color);
+      color: var(--on-color);
+      font-weight: 700;
+      font-size: 0.9375rem;
+    }
+
+    /* The words in a post */
+    .words > * + *, .trail > * + * {
+      margin-top: 1rem;
+    }
+    .words :is(p, ul, ol, blockquote, figure, pre, h1, h2, h3) {
+      margin-block: 0 1rem;
+    }
+    .words > :last-child, .words > :last-child > :last-child {
+      margin-bottom: 0;
+    }
+    .words h1, .words h2 {
+      color: inherit;
+      font-size: 1.625rem;
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+    }
+    .words h3 {
+      font-size: 1.3125rem;
+    }
+    .words :is(ul, ol) {
+      padding-left: 1.25rem;
+    }
+    .words blockquote {
+      margin-inline: 0;
+      padding: 1rem 1.25rem;
+      border-radius: 1rem;
+      background: var(--raised);
+    }
+    .words pre, .words .npf_chat {
+      padding: 1rem;
+      overflow-x: auto;
+      border-radius: 1rem;
+      background: var(--raised);
+      font: 0.9375rem/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      white-space: pre-wrap;
+    }
+    .words hr {
+      height: 0.375rem;
+      margin: 1.5rem 0;
+      border: 0;
+      border-radius: 1rem;
+      background: var(--raised);
+    }
+
+    blockquote.words {
+      margin: 0;
+      padding: 0;
+    }
+    .words > div:not(:last-child) {
+      margin-bottom: 1rem;
+    }
+    .words > .npf_row:has(+ .npf_row) {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Photos, videos, and things people paste in */
+    .words :is(img, video, iframe), .media :is(img, video, iframe) {
+      display: block;
+      border-radius: 1rem;
+    }
+    .words figure.tmblr-full img, .media img {
+      width: 100%;
+    }
+    .words iframe, .media iframe {
+      width: 100%;
+    }
+    .words audio, .media audio {
+      width: 100%;
+    }
+    .npf_row {
+      display: flex;
+      gap: 0.5rem;
+    }
+    .npf_row > .npf_col {
+      flex: 1;
+      min-width: 0;
+    }
+    .words .npf_row figure {
+      height: 100%;
+      margin: 0;
+    }
+    .words .npf_row:has(.npf_col + .npf_col) img {
+      height: 100%;
+      object-fit: cover;
+    }
+    .npf_inline_image_portrait_wrapper img {
+      width: 100%;
+    }
+
+    /* The fancy text you can pick on Tumblr */
+    .words .npf_quote, .quote {
+      font: 700 1.625rem/1.25 var(--cute);
+      letter-spacing: -0.03em;
+    }
+    .words .npf_quirky {
+      font: 800 1.5rem/1.25 var(--cute);
+      letter-spacing: -0.03em;
+      color: var(--link);
+    }
+
+    /* Links with a preview */
+    .npf_link a, .link-card {
+      display: grid;
+      gap: 0.25rem;
+      padding: 1.25rem;
+      border-radius: 1rem;
+      background: var(--color);
+      color: var(--on-color);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .npf_link a:hover, .link-card:hover {
+      color: var(--on-color);
+      text-decoration: underline;
+    }
+    .link-card small {
+      font-weight: 400;
+      font-size: 0.9375rem;
+    }
+
+    /* Questions */
+    .question {
+      display: grid;
+      gap: 0.5rem;
+      padding: 1.25rem;
+      border-radius: 1rem;
+      background: var(--color);
+      color: var(--on-color);
+    }
+    .question a {
+      color: inherit;
+      font-weight: 700;
+    }
+    .question a:hover {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Who said what in a reblog */
+    .trail > section + section {
+      padding-top: 1rem;
+      border-top: 2px solid var(--raised);
+    }
+    .who {
+      display: flex;
+      align-items: center;
+      gap: 0.625rem;
+      margin-bottom: 0.75rem;
+      font-weight: 700;
+    }
+    .who img {
+      width: 2rem;
+      height: 2rem;
+      border-radius: 0.625rem;
+    }
+    .who a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .who a:hover {
+      color: var(--link);
+    }
+
+    /* Chats */
+    .chat {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .chat li {
+      padding: 0.5rem 0.875rem;
+      border-radius: 0.75rem;
+    }
+    .chat li:nth-child(odd) {
+      background: var(--raised);
+    }
+
+    /* ==================== UNDER A POST ==================== */
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.375rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .tags a {
+      display: block;
+      padding: 0.25rem 0.75rem;
+      border-radius: 0.625rem;
+      background: var(--raised);
+      color: var(--text);
+      font-size: 0.9375rem;
+      text-decoration: none;
+    }
+    .tags a:hover {
+      background: var(--color);
+      color: var(--on-color);
+    }
+    .details {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.25rem 1rem;
+      color: var(--dim);
+      font-size: 0.9375rem;
+    }
+    .details > a {
+      padding: 0.375rem 0;
+      color: var(--dim);
+    }
+    .details > a:hover {
+      color: var(--link);
+    }
+    .buttons {
+      display: flex;
+      gap: 0.875rem;
+      align-items: center;
+      margin-left: auto;
+    }
+
+    .notes ol.notes {
+      display: grid;
+      gap: 0.5rem;
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+      font-size: 0.9375rem;
+    }
+    .notes li.note {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 0.625rem;
+      align-items: center;
+    }
+    .notes img.avatar {
+      display: block;
+      width: 1.5rem;
+      height: 1.5rem;
+      border-radius: 0.5rem;
+    }
+    .notes blockquote {
+      flex-basis: 100%;
+      margin: 0;
+      padding: 0.5rem 0.875rem;
+      border-radius: 0.75rem;
+      background: var(--raised);
+    }
+
+    /* ==================== BOTTOM ==================== */
+
+    #more {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: space-between;
+    }
+    #more .button {
+      background: var(--neon);
+      color: var(--on-color);
+    }
+    #more .button:hover {
+      background: var(--orchid);
+    }
+    #more svg {
+      width: 1.25rem;
+      height: 1.25rem;
+    }
+    #more .next {
+      margin-left: auto;
+    }
+    footer {
+      color: var(--dim);
+      font-size: 0.9375rem;
+    }
+
+    /* ==================== BIGGER SCREENS ==================== */
+
+    @media (width >= 900px) {
+      #page {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 36rem);
+        gap: 4rem;
+        padding: 3rem 2.5rem 5rem;
+      }
+
+      /* Stays put while you scroll */
+      #side {
+        position: sticky;
+        top: 3rem;
+        max-height: calc(100vh - 6rem);
+        overflow-y: auto;
+
+        /* Room for the outline you see when you tab through */
+        margin: -0.5rem;
+        padding: 0.5rem;
+      }
+      h1 {
+        font-size: clamp(3.5rem, 7vw, 5.5rem);
+      }
+      article {
+        padding: 1.75rem;
+      }
+    }
+
+    {CustomCSS}
+  </style>
+
+  <!-- LIGHT AND DARK. Goes with your device until you pick one -->
+  <script>
+    const root = document.documentElement;
+    const darkPreference = matchMedia("(prefers-color-scheme: dark)");
+
+    // Some browsers block storage so this is allowed to fail
+    function getSavedVersion() {
+      try {
+        return localStorage.getItem("githugs-version");
+      } catch (error) {
+        return null;
+      }
+    }
+
+    function showVersion(version) {
+      root.dataset.version = version;
+      const button = document.getElementById("mode");
+      if (!button) {
+        return;
+      }
+      const isDark = version === "dark";
+      button.ariaLabel = "Switch to " + (isDark ? "light" : "dark") + " mode";
+      button.querySelector("use").setAttribute("href", isDark ? "#sun" : "#moon");
+      document.querySelector('meta[name="theme-color"]').content = isDark ? "#0a0a0a" : "#fff8fc";
+    }
+
+    function switchVersion() {
+      const version = root.dataset.version === "dark" ? "light" : "dark";
+      try {
+        localStorage.setItem("githugs-version", version);
+      } catch (error) {
+        // It still changes and it won't be remembered
+      }
+      showVersion(version);
+    }
+
+    // Makes a long title smaller so it doesn't break in the middle of a word
+    function fitTitle() {
+      const title = document.querySelector("h1");
+      if (!title) {
+        return;
+      }
+      title.style.fontSize = "";
+      const room = title.parentElement.clientWidth;
+      if (title.scrollWidth > room) {
+        title.style.fontSize = (parseFloat(getComputedStyle(title).fontSize) * room) / title.scrollWidth * 0.97 + "px";
+      }
+    }
+
+    const pickVersion = () => showVersion(getSavedVersion() || (darkPreference.matches ? "dark" : "light"));
+    pickVersion();
+
+    document.addEventListener("DOMContentLoaded", () => {
+      pickVersion();
+      document.getElementById("mode").addEventListener("click", switchVersion);
+      darkPreference.addEventListener("change", pickVersion);
+
+      fitTitle();
+      document.fonts.ready.then(fitTitle);
+      addEventListener("resize", fitTitle);
+    });
+  </script>
+</head>
+<body>
+
+  <!-- ICONS. Phosphor duotone -->
+  <svg class="hide" aria-hidden="true">
+    <symbol id="sun" viewBox="0 0 256 256"><path d="M184,128a56,56,0,1,1-56-56A56,56,0,0,1,184,128Z" opacity="0.2"/><path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></symbol>
+    <symbol id="moon" viewBox="0 0 256 256"><path d="M227.89,147.89A96,96,0,1,1,108.11,28.11,96.09,96.09,0,0,0,227.89,147.89Z" opacity="0.2"/><path d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></symbol>
+    <symbol id="magnifying-glass" viewBox="0 0 256 256"><path d="M192,112a80,80,0,1,1-80-80A80,80,0,0,1,192,112Z" opacity="0.2"/><path d="M229.66,218.34,179.6,168.28a88.21,88.21,0,1,0-11.32,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></symbol>
+    <symbol id="arrow-left" viewBox="0 0 256 256"><path d="M112,56V200L40,128Z" opacity="0.2"/><path d="M216,120H120V56a8,8,0,0,0-13.66-5.66l-72,72a8,8,0,0,0,0,11.32l72,72A8,8,0,0,0,120,200V136h96a8,8,0,0,0,0-16ZM104,180.69,51.31,128,104,75.31Z"/></symbol>
+    <symbol id="arrow-right" viewBox="0 0 256 256"><path d="M216,128l-72,72V56Z" opacity="0.2"/><path d="M221.66,122.34l-72-72A8,8,0,0,0,136,56v64H40a8,8,0,0,0,0,16h96v64a8,8,0,0,0,13.66,5.66l72-72A8,8,0,0,0,221.66,122.34ZM152,180.69V75.31L204.69,128Z"/></symbol>
+  </svg>
+
+  <div id="page">
+
+    <!-- SIDE -->
+    <header id="side">
+      {block:IfShowHeaderPicture}<img id="header-image" src="{HeaderImage}" alt="">{/block:IfShowHeaderPicture}
+      {block:ShowAvatar}<img id="avatar" class="{AvatarShape}" src="{PortraitURL-128}" alt="" width="128" height="128">{/block:ShowAvatar}
+      {block:ShowTitle}<h1><a href="/">{Title}</a></h1>{/block:ShowTitle}
+      {block:ShowDescription}{block:Description}<div id="description">{Description}</div>{/block:Description}{/block:ShowDescription}
+
+      <nav id="links" aria-label="Links">
+        <a href="/">Home</a>
+        {block:HasPages}{block:Pages}<a href="{URL}">{Label}</a>{/block:Pages}{/block:HasPages}
+        {block:IfFirstLinkName}<a href="{text:First link address}">{text:First link name}</a>{/block:IfFirstLinkName}
+        {block:IfSecondLinkName}<a href="{text:Second link address}">{text:Second link name}</a>{/block:IfSecondLinkName}
+        {block:IfThirdLinkName}<a href="{text:Third link address}">{text:Third link name}</a>{/block:IfThirdLinkName}
+        {block:IfFourthLinkName}<a href="{text:Fourth link address}">{text:Fourth link name}</a>{/block:IfFourthLinkName}
+        {block:AskEnabled}<a href="/ask">{AskLabel}</a>{/block:AskEnabled}
+        {block:SubmissionsEnabled}<a href="/submit">{SubmitLabel}</a>{/block:SubmissionsEnabled}
+        <a href="/archive">Archive</a>
+      </nav>
+
+      <div id="tools">
+        {block:IfShowSearch}<form action="/search" method="get" role="search">
+          <label class="hide" for="search">Search this blog</label>
+          <input type="search" id="search" name="q" value="{SearchQuery}" placeholder="Search">
+          <button aria-label="Search"><svg aria-hidden="true"><use href="#magnifying-glass"/></svg></button>
+        </form>{/block:IfShowSearch}
+        <button type="button" id="mode" aria-label="Switch to light mode"><svg aria-hidden="true"><use href="#sun"/></svg></button>
+      </div>
+    </header>
+
+    <!-- POSTS -->
+    <main id="posts">
+      {block:TagPage}<h2 class="where">#{Tag}</h2>{/block:TagPage}
+      {block:SearchPage}<h2 class="where">{SearchResultCount} for {SearchQuery}</h2>{/block:SearchPage}
+      {block:DayPage}<h2 class="where">{DayOfMonth} {Month} {Year}</h2>{/block:DayPage}
+
+      {block:Posts inlineMediaWidth="1280" inlineNestedMediaWidth="540"}
+      <article>
+        {block:PinnedPostLabel}<p class="pinned">{PinnedPostLabel}</p>{/block:PinnedPostLabel}
+
+        {block:Text}
+        {block:Title}<h2><a href="{Permalink}">{Title}</a></h2>{/block:Title}
+        {block:NotReblog}<div class="words">{Body}</div>{/block:NotReblog}
+        {block:RebloggedFrom}<div class="trail">
+          {block:Reblogs}<section>
+            <p class="who"><img src="{PortraitURL-64}" alt="">{block:HasPermalink}<a href="{Permalink}">{Username}</a>{/block:HasPermalink}{block:HasNoPermalink}{Username}{/block:HasNoPermalink}</p>
+            <div class="words">{Body}</div>
+          </section>{/block:Reblogs}
+        </div>{/block:RebloggedFrom}
+        {/block:Text}
+
+        {block:Photo}
+        <figure class="media">{LinkOpenTag}<img src="{PhotoURL-HighRes}" alt="{PhotoAlt}">{LinkCloseTag}</figure>
+        {block:Caption}<div class="words">{Caption}</div>{/block:Caption}
+        {/block:Photo}
+
+        {block:Panorama}
+        <figure class="media">{LinkOpenTag}<img src="{PhotoURL-Panorama}" alt="{PhotoAlt}">{LinkCloseTag}</figure>
+        {block:Caption}<div class="words">{Caption}</div>{/block:Caption}
+        {/block:Panorama}
+
+        {block:Photoset}
+        <div class="media">{Photoset}</div>
+        {block:Caption}<div class="words">{Caption}</div>{/block:Caption}
+        {/block:Photoset}
+
+        {block:Quote}
+        <blockquote class="words"><p class="quote">{Quote}</p>{block:Source}<div>{Source}</div>{/block:Source}</blockquote>
+        {/block:Quote}
+
+        {block:Link}
+        <a class="link-card" href="{URL}" {Target}>{Name}{block:Host}<small>{Host}</small>{/block:Host}</a>
+        {block:Description}<div class="words">{Description}</div>{/block:Description}
+        {/block:Link}
+
+        {block:Chat}
+        {block:Title}<h2><a href="{Permalink}">{Title}</a></h2>{/block:Title}
+        <ul class="chat">{block:Lines}<li>{block:Label}<b>{Label}</b> {/block:Label}{Line}</li>{/block:Lines}</ul>
+        {/block:Chat}
+
+        {block:Audio}
+        <div class="media">{block:AudioEmbed}{AudioEmbed-640}{/block:AudioEmbed}</div>
+        {block:Caption}<div class="words">{Caption}</div>{/block:Caption}
+        {/block:Audio}
+
+        {block:Video}
+        <div class="media">{Video-700}</div>
+        {block:Caption}<div class="words">{Caption}</div>{/block:Caption}
+        {/block:Video}
+
+        {block:Answer}
+        <div class="question"><p>{Asker} asked</p><div>{Question}</div></div>
+        <div class="words">{Answer}</div>
+        {/block:Answer}
+
+        {block:IfShowTags}{block:HasTags}<ul class="tags" aria-label="Tags">{block:Tags}<li><a href="{TagURL}">#{Tag}</a></li>{/block:Tags}</ul>{/block:HasTags}{/block:IfShowTags}
+
+        {block:Date}<div class="details">
+          <a href="{Permalink}">{DayOfMonth} {Month} {Year}</a>
+          {block:NoteCount}<a href="{Permalink}#notes">{NoteCountWithLabel}</a>{/block:NoteCount}
+          {block:ContentSource}<a href="{SourceURL}">{SourceTitle}</a>{/block:ContentSource}
+          <span class="buttons">{ReblogButton color="grey" size="22"}{LikeButton color="grey" size="22"}</span>
+        </div>{/block:Date}
+
+        {block:PostNotes}<section class="notes" id="notes"><h2>notes</h2>{PostNotes}</section>{/block:PostNotes}
+      </article>
+      {/block:Posts}
+
+      <!-- BOTTOM -->
+      {block:Pagination}<nav id="more" aria-label="More posts">
+        {block:PreviousPage}<a class="button" href="{PreviousPage}"><svg aria-hidden="true"><use href="#arrow-left"/></svg>Newer</a>{/block:PreviousPage}
+        {block:NextPage}<a class="button next" href="{NextPage}">Older<svg aria-hidden="true"><use href="#arrow-right"/></svg></a>{/block:NextPage}
+      </nav>{/block:Pagination}
+      {block:PermalinkPagination}<nav id="more" aria-label="More posts">
+        {block:NextPost}<a class="button" href="{NextPost}"><svg aria-hidden="true"><use href="#arrow-left"/></svg>Newer</a>{/block:NextPost}
+        {block:PreviousPost}<a class="button next" href="{PreviousPost}">Older<svg aria-hidden="true"><use href="#arrow-right"/></svg></a>{/block:PreviousPost}
+      </nav>{/block:PermalinkPagination}
+
+      <footer>Theme by <a href="https://githugs.dev/theme">githugs</a></footer>
+    </main>
+
+  </div>
+</body>
+</html>

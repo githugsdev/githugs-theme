@@ -1,6 +1,6 @@
 # Starship
 
-A little prompt with a heart that turns red when something breaks. See it at [githugs.dev/starship](https://githugs.dev/starship).
+A little prompt with a heart that turns red when something breaks. If you want one without Starship use [Boop](https://githugs.dev/boop).
 
 The colors come from your terminal, so put GitHugs on your terminal first.
 
@@ -14,7 +14,7 @@ The colors come from your terminal, so put GitHugs on your terminal first.
 3. Get mine:
 
    ```
-   curl -fsSL --create-dirs -o ~/.config/starship.toml https://githugs.dev/starship/starship.toml
+   curl -fsSL --create-dirs -o ~/.config/starship.toml https://raw.githubusercontent.com/githugsdev/githugs-theme/main/themes/starship/starship.toml
    ```
 
 Press enter in your terminal and it's there.

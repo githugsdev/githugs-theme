@@ -19,6 +19,7 @@ See it at [githugs.dev/theme](https://githugs.dev/theme).
 | Raspberry Pi terminal | [themes/raspberry-pi](themes/raspberry-pi/install.md) |
 | Starship | [themes/starship](themes/starship/install.md) |
 | Sublime Text | [themes/sublime](themes/sublime/install.md) |
+| Tumblr | [themes/tumblr](themes/tumblr/install.md) |
 | VS Code | [themes/vscode](themes/vscode/install.md) |
 | Zed | [themes/zed](themes/zed/install.md) |
 
