@@ -1,6 +1,6 @@
 # GitHugs for VS Code
 
-Neon green and orchid purple in the dark. Bubblegum pink when the lights are on. Every part of your code gets its own color.
+Neon brutalism but make it cozy. Every part of your code gets its own color.
 
 - **GitHugs Dark:** the lights are off and the neon is on
 - **GitHugs Soft:** the same colors on a dimmer
