@@ -127,6 +127,11 @@
     img, video {
       height: auto;
     }
+    /* Tumblr adds this to pictures with a description */
+    .tmblr-alt-text-helper {
+      overflow-wrap: normal;
+      white-space: nowrap;
+    }
     svg {
       fill: currentColor;
     }
@@ -545,6 +550,10 @@
       gap: 0.875rem;
       align-items: center;
       margin-left: auto;
+    }
+    /* The heart gets a white box in dark mode without this */
+    .like_button iframe {
+      color-scheme: light;
     }
 
     .notes ol.notes {
