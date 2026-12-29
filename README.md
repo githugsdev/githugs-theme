@@ -17,6 +17,7 @@ See it at [githugs.dev/theme](https://githugs.dev/theme).
 | Jellyfin | [themes/jellyfin](themes/jellyfin/install.md) |
 | Mac Terminal | [themes/mac-terminal](themes/mac-terminal/install.md) |
 | Raspberry Pi terminal | [themes/raspberry-pi](themes/raspberry-pi/install.md) |
+| Starship | [themes/starship](themes/starship/install.md) |
 | VS Code | [themes/vscode](themes/vscode/install.md) |
 
 ## Use the colors
